@@ -36,3 +36,38 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+.header {
+  height: 64px;
+  background-color: #FFFFFF;
+}
+
+.main {
+  height: 524px;
+  background-color: #FF4646;
+  background-image: url(../images/bg-snow.png);
+  background-image: url(../images/bg-ball.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  background-color: aqua;
+  width: 1276px;
+  margin: 0 auto;
+}
+.logo {
+}
+.header-menu {
+}
+.header-menu-list {
+}
+.header-menu-item {
+}
+.header-menu-item-link {
+}
+.main {
+}
