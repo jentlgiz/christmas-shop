@@ -1,9 +1,4 @@
-/*
-  .allura-regular {
-  font-family: "Allura", serif;
-  font-weight: 400;
-  font-style: normal;
-} */
+/* common */
 
 *,
 *::before,
@@ -14,6 +9,14 @@
 body {
   margin: 0;
   font-family: "Montserrat", serif;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 50px;
 }
 
 h1,
@@ -37,6 +40,8 @@ ul {
   list-style-type: none;
 }
 
+/* header */
+
 .header {
   height: 64px;
   font-size: 12px;
@@ -44,17 +49,6 @@ ul {
   line-height: 15.6px;
   color: #181C29;
 }
-
-.main {
-  height: 524px;
-  background-color: #FF4646;
-  background-image: url(../images/bg-snow.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
-/* background-image: url(../images/bg-ball.png); */
 
 .header-top {
   display: flex;
@@ -105,3 +99,39 @@ ul {
   text-decoration: none;
   color: #181C29;
 }
+
+/* hero section */
+
+.main, .main-hero-container {
+  height: 524px;
+  background-image: url(../images/bg-ball.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.main {
+  background-color: #FF4646;
+  background-image: url(../images/bg-snow.png);
+  border-radius: 15px 15px 0 0;
+}
+
+.main-hero-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.main-hero-section {
+  width: 426px;
+  height: 404px;
+  background-color: aliceblue;
+}
+
+.hero-caption {
+  font-family: "Allura", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
