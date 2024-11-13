@@ -61,6 +61,7 @@ ul {
 }
 
 .header-logo {
+  gap: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -68,14 +69,12 @@ ul {
   color: #181C29;
   list-style-type: none;
   line-height: 15.6px;
-  letter-spacing:5%;
 }
 
 .logo-icon {
   width: 24px;
   height: 24px;
   margin-left: 20px;
-  margin-right: 10px;
 }
 
 .header-menu {
@@ -116,10 +115,12 @@ ul {
 }
 
 .main-hero-section {
+  max-width: 430px;
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -51%);
+  gap: 12px;
   text-align: center;
 }
 
@@ -129,9 +130,12 @@ ul {
   font-family: "Allura", serif;
   font-weight: 400;
   font-style: normal;
+  letter-spacing: .0.1em;
+  padding-top: 15px;
 }
 
 .hero-caption-h1 {
+  max-height: 144px;
   font-size: 32px;
   text-transform: uppercase;
   color: #FFFFFF;
@@ -141,6 +145,7 @@ ul {
 }
 
 .button {
+  margin: 0 auto;
   width: 235px;
   height: 56px;
   padding-top: 20px, 32px, 20px, 32px;
@@ -148,5 +153,6 @@ ul {
   border-radius: 20px;
   opacity: 0px;
   background-color: #181C29;
+  color: #FFFFFF;
 }
 
