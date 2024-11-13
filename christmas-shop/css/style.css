@@ -69,6 +69,7 @@ ul {
   color: #181C29;
   list-style-type: none;
   line-height: 15.6px;
+  text-transform: uppercase;
 }
 
 .logo-icon {
@@ -94,12 +95,13 @@ ul {
   max-height: 40px;
   margin-left: 20px;
   text-decoration: none;
+  text-transform: uppercase;
   color: #181C29;
 }
 
 /* hero section */
 
-.main, .main-hero-container {
+.main, .main-container {
   height: 524px;
   background-image: url(../images/bg-ball.png);
   background-repeat: no-repeat;
@@ -114,7 +116,7 @@ ul {
   position: relative;
 }
 
-.main-hero-section {
+.main-section {
   max-width: 430px;
   position: absolute;
   top: 50%;
@@ -134,7 +136,7 @@ ul {
   padding-top: 15px;
 }
 
-.hero-caption-h1 {
+.hero-slogan {
   max-height: 144px;
   font-size: 32px;
   text-transform: uppercase;
@@ -154,5 +156,56 @@ ul {
   opacity: 0px;
   background-color: #181C29;
   color: #FFFFFF;
+}
+
+/* about section */
+
+.about-container {
+  background-color: #FF4646;
+  background-image: url(../images/bg-snow.png);
+  padding-top: 60px;
+}
+
+.about-content {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  max-width: 1276px;
+  max-height: 528px;
+  display: flex;
+  justify-content: center;
+  margin-left: 82px;
+}
+
+.about-section {
+  max-width: 638px;
+  padding-right: 60px;
+  padding-left: 60px;
+}
+
+.about-caption {
+  background-color: palevioletred;
+}
+
+.about-slogan {
+  background-color: greenyellow;
+}
+
+.about-text {
+  background-color: #FF4646;
+}
+
+.about-img {
+  width: 638px;
+  height: 528px;
+  border-radius: 20px;
+  background-image: url(../images/santa.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.santa-img {
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
 }
 
