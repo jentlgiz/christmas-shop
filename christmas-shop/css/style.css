@@ -43,7 +43,9 @@ ul {
 /* header */
 
 .header {
-  height: 64px;
+  max-height: 64px;
+  padding-top: 12px;
+  padding-bottom: 12px;
   font-size: 12px;
   font-weight: 600;
   line-height: 15.6px;
@@ -54,35 +56,32 @@ ul {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 1276px;
-  height: 64px;
+  max-width: 1276px;
   margin: 0 auto;
 }
 
-.logo {
+.header-logo {
   display: flex;
   align-items: center;
-  width: 141px;
-  min-height: 40px;
-  padding-left: 20px;
-  padding-right: 20px;
-  padding-top: 8px;
-  padding-bottom: 8px;
+  justify-content: space-between;
   text-decoration: none;
   color: #181C29;
   list-style-type: none;
+  line-height: 15.6px;
+  letter-spacing:5%;
 }
 
 .logo-icon {
+  width: 24px;
+  height: 24px;
+  margin-left: 20px;
   margin-right: 10px;
 }
 
 .header-menu {
-  padding-right: 20px;
-  padding-left: 20px;
   padding-top: 12px;
   padding-bottom: 12px;
-  width: 376px;
+  max-width: 376px;
 }
 
 .header-menu-list {
@@ -92,9 +91,8 @@ ul {
 .header-menu-item {
   display: flex;
   align-items: center;
-  width: 78px;
-  height: 40px;
-  margin-right: 20px;
+  max-width: 78px;
+  max-height: 40px;
   margin-left: 20px;
   text-decoration: none;
   color: #181C29;
@@ -113,25 +111,42 @@ ul {
 .main {
   background-color: #FF4646;
   background-image: url(../images/bg-snow.png);
-  border-radius: 15px 15px 0 0;
-}
-
-.main-hero-container {
-  display: flex;
-  justify-content: center;
-  padding-top: 60px;
-  padding-bottom: 60px;
+  border-radius: 20px 20px 0 0;
+  position: relative;
 }
 
 .main-hero-section {
-  width: 426px;
-  height: 404px;
-  background-color: aliceblue;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
 }
 
 .hero-caption {
+  font-size: 24px;
+  color: #FFFFFF;
   font-family: "Allura", serif;
   font-weight: 400;
   font-style: normal;
+}
+
+.hero-caption-h1 {
+  font-size: 32px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  font-weight: 600;
+  line-height: 150%;
+  letter-spacing: 0.18em;
+}
+
+.button {
+  width: 235px;
+  height: 56px;
+  padding-top: 20px, 32px, 20px, 32px;
+  gap: 0;
+  border-radius: 20px;
+  opacity: 0px;
+  background-color: #181C29;
 }
 
