@@ -16,7 +16,6 @@ body {
 .container {
   max-width: 1440px;
   margin: 0 auto;
-  min-height: 50px;
 }
 
 h1,
@@ -67,8 +66,6 @@ ul {
   justify-content: space-between;
   text-decoration: none;
   color: #181C29;
-  list-style-type: none;
-  line-height: 15.6px;
   text-transform: uppercase;
 }
 
@@ -81,23 +78,46 @@ ul {
 .header-menu {
   padding-top: 12px;
   padding-bottom: 12px;
-  max-width: 376px;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .header-menu-list {
   display: flex;
+  gap: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
 }
 
 .header-menu-item {
-  display: flex;
-  align-items: center;
   max-width: 78px;
   max-height: 40px;
-  margin-left: 20px;
   text-decoration: none;
   text-transform: uppercase;
   color: #181C29;
+  padding-left: 20px;
+  padding-right: 20px;
+  transform: scale(00.12em);
 }
+
+.item_gifts {
+  margin-left: 60px;
+  margin-right: 3px;
+}
+
+.item_about {
+  margin-right: 10px;
+}
+
+.item_best {
+  margin-right: 5px;
+}
+
+.item_contacts {
+  padding-right: 1px;
+  margin-right: 0.5px;
+}
+
 
 /* hero section */
 
@@ -117,13 +137,15 @@ ul {
 }
 
 .main-section {
+  background-color: aqua;
   max-width: 430px;
+  max-height: 410px;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -51%);
-  gap: 12px;
   text-align: center;
+  gap: 12px;
 }
 
 .hero-caption {
@@ -133,7 +155,6 @@ ul {
   font-weight: 400;
   font-style: normal;
   letter-spacing: .0.1em;
-  padding-top: 15px;
 }
 
 .hero-slogan {
@@ -147,7 +168,7 @@ ul {
 }
 
 .button {
-  margin: 0 auto;
+  display: inline-block;
   width: 235px;
   height: 56px;
   padding-top: 20px, 32px, 20px, 32px;
@@ -156,6 +177,12 @@ ul {
   opacity: 0px;
   background-color: #181C29;
   color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 56px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 /* about section */
@@ -233,3 +260,4 @@ ul {
   border-radius: 20px;
 }
 
+/* slider */
