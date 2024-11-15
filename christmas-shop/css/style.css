@@ -25,7 +25,6 @@ h6, p, a {
 
 a,
 a:visited {
-  color: inherit;
   text-decoration: none;
 }
 
@@ -63,7 +62,7 @@ ul {
   letter-spacing: 0.18em;
 }
 
-.slogan, .header-logo, .header-menu-item, .button, .offer-work-title {
+.slogan, .header-logo, .header-menu-item, .button, .offer-work-title, .gifts-menu-item {
   text-transform: uppercase;
 }
 
@@ -110,10 +109,7 @@ ul {
 }
 
 .header-menu {
-  padding-top: 12px;
-  padding-bottom: 12px;
-  padding-left: 20px;
-  padding-right: 20px;
+  padding: 12px 20px 12px 20px;
 }
 
 .header-menu-list {
@@ -290,6 +286,8 @@ ul {
 
 /* gifts page */
 
+/* gifts header */
+
 .gifts-container {
   background-image: url(../images/bg-garland.png);
   background-color: #FF4646;
@@ -312,8 +310,34 @@ ul {
   margin-top: 40px;
 }
 
+/* gifts menu bar */
+
 .gifts-menu {
-  background-color: #9a9da8;
+  background-color: #FF4646;
+}
+
+.gifts-menu-nav {
+  display: flex;
+  justify-content: center;
+}
+
+.gifts-menu-list {
+  margin-top: 25px;
+  width: 474px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.gifts-menu-item {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15.6px;
+  letter-spacing: 0.05em;
+  text-align: left;
+  padding: 12px 20px 12px 20px;
+  color: #FFFFFF;
 }
 
 /* gifts section */
