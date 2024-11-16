@@ -63,7 +63,8 @@ ul {
 }
 
 .slogan, .header-logo, .header-menu-item, .button, .offer-work-title,
-.gifts-menu-item, .gift-work-title, .gift-health-title, .gift-harmony-title {
+.gifts-menu-item, .gift-work-title, .gift-health-title, .gift-harmony-title,
+.gift-text, .footer-text, .footer-slogan {
   text-transform: uppercase;
 }
 
@@ -296,12 +297,24 @@ ul {
   width: 417.33px;
   height: 204px;
   border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
 }
 
 .footer-text {
+  padding-top: 13px;
+  padding-left: 4px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  text-align: center;
 }
 
 .footer-slogan {
+  padding-top: 10px;
 }
 
 .footer-socials {
@@ -349,7 +362,7 @@ ul {
   width: 426px;
   height: 144px;
   text-align: center;
-  margin-top: 39px;
+  margin-top: 38px;
 }
 
 /* gifts menu bar */
@@ -393,7 +406,7 @@ ul {
 /* gifts section */
 
 .gifts-cards {
-  padding-top: 20px;
+  padding-top: 19.5px;
   padding-bottom: 60px;
   display: grid;
   grid-template-columns: 310px 310px 310px 310px;
@@ -455,18 +468,19 @@ ul {
   color: #FF43F7;
 }
 
-.gift-text {
+.gift-text, .footer-slogan {
 font-size: 16px;
 font-weight: 600;
 line-height: 24.32px;
 letter-spacing: 0.08em;
 text-align: left;
-text-transform: uppercase;
 color: #181C29;
-padding-top: 8px;
-padding-left: 20px;
 }
 
+.gift-text {
+  padding-top: 8px;
+  padding-left: 20px;
+}
 
 /* media  */
 
