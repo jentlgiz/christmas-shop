@@ -281,6 +281,7 @@ ul {
 .footer {
   display: block;
   justify-items: center;
+  padding-bottom: 50px;
 }
 
 .footer-section {
@@ -290,6 +291,7 @@ ul {
   border-radius: 20px;
   gap: 12px;
   padding-top: 60px;
+  padding-bottom: 68px;
 }
 
 .footer-contacts {
@@ -318,27 +320,34 @@ ul {
 }
 
 .footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .socials {
+  width: 196px;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.telegram {
-}
 
-.facebook {
-}
-
-.instagram {
-}
-
-.twitter {
+.telegram, .facebook, .instagram, .twitter {
+  display: flex;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
 }
 
 .design-copyright {
+  padding-top: 9px;
 }
 
 .design-author {
+  padding-top: 13px;
+  color: #181C29;
 }
 
 /* gifts page */
