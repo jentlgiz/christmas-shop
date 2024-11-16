@@ -64,7 +64,7 @@ ul {
 
 .slogan, .header-logo, .header-menu-item, .button, .offer-work-title,
 .gifts-menu-item, .gift-work-title, .gift-health-title, .gift-harmony-title,
-.gift-text, .footer-text, .footer-slogan {
+.gift-text, .footer-text, .footer-slogan, .slider-text {
   text-transform: uppercase;
 }
 
@@ -238,6 +238,94 @@ ul {
 
 /* slider */
 
+.slider-container {
+  display: block;
+  padding-left: 80px;
+  padding-top: 120px;
+}
+
+.slider-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.slider-section-caption {
+  display: inline;
+  align-self: center;
+}
+
+.slider-row {
+  width: 1993px;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  overflow: hidden;
+  background-color: khaki;
+  padding-top: 17px;
+}
+
+.slider-text {
+  width: auto;
+  display: flex;
+  align-self: center;
+  color: #ECF3F8;
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 97.52px;
+  text-align: center;
+  background-color: #06A44F;
+  overflow: hidden;
+}
+
+.slider-caption {
+  display: flex;
+  justify-content: center;
+  padding-right: 55px;
+}
+
+.slider-slogan {
+  padding-top: 10px;
+  padding-right: 75px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  text-align: center;
+}
+
+.slider-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.text-dream {
+  display: none;
+}
+
+.snowman-img {
+  background-image: url(../images/snowman.png);
+}
+
+.tree-img {
+  background-image: url(../images/christmas-tree.png);
+}
+
+.ball-img {
+  background-image: url(../images/christmas-tree-ball.png);
+  overflow: hidden;
+}
+
+.house-img {
+  background-image: url(../images/fairytale-house.png);
+  display: none;
+}
+
 .slider-button {
   display: flex;
   gap: 20px;
@@ -292,6 +380,7 @@ ul {
   gap: 12px;
   padding-top: 60px;
   padding-bottom: 68px;
+  cursor: pointer;
 }
 
 .footer-contacts {
