@@ -164,6 +164,7 @@ ul {
   box-sizing: content-box;
   list-style-type: none;
   cursor: pointer;
+  transition: 0.4s;
 }
 
 .header-menu-item:hover {
@@ -200,6 +201,7 @@ ul {
   height: 56px;
   border-radius: 20px;
   background-color: #181C29;
+  color: #FFFFFF;
   font-size: 12px;
   font-weight: 600;
   line-height: 56px;
@@ -207,11 +209,18 @@ ul {
   text-align: center;
   margin-bottom: 16px;
   cursor: pointer;
+  transition: 0.4s;
 }
 
 .button a:visited {
   color: #FFFFFF;
 }
+
+.button:hover {
+  background: #FFFFFF;
+  color: rgba(24, 28, 41, 1);
+}
+
 
 /* about section */
 
@@ -398,6 +407,10 @@ ul {
   text-align: center;
   transition: 0.5s;
   cursor: pointer;
+}
+
+.slider-button_right {
+  rotate:180deg;
 }
 
 .slider-button_left:hover,
