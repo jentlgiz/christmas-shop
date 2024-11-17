@@ -173,7 +173,7 @@ ul {
 
 /* about section */
 
-.about-container, .slider-container, .main {
+.about-container, .slider-container, .main, .best-gifts-container {
   background-color: #FF4646;
   background-image: url(../images/bg-snow.png);
 }
@@ -367,16 +367,13 @@ ul {
   fill: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
 }
 
-.best-gifts {
-  background-color: #657cc8;
+/* .best-gifts-container {
 }
 
 .best-gifts-section {
-  background-color: palevioletred;
-}
+} */
 
 .best-gifts-label {
-  background-color:#FF4646;
   display: block;
   justify-items: center;
   padding-top: 100px;
@@ -391,7 +388,6 @@ letter-spacing: 0.16em;
 text-align: center;
 text-underline-position: from-font;
 text-decoration-skip-ink: none;
-
 }
 
 /* .best-gifts-caption {
@@ -399,11 +395,84 @@ text-decoration-skip-ink: none;
 } */
 
 .best-gifts-row {
-  background-color: #FF4646;
   display: flex;
   justify-content: center;
   gap: 12px;
   padding-top: 17px;
+  padding-bottom: 60px;
+}
+
+.CTA-container  {
+  background-image: url(../images/bg-snow.png);
+  height: 668px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: #FF4646;
+  display: flex;
+  justify-content: center;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.CTA-background-image {
+  background-image: url(../images/bg-forest.png);
+  width: 1440px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+
+.CTA-section {
+  max-width: 426px;
+  margin-top: 180px;
+}
+
+.CTA-wrapper {
+ display: block;
+ justify-content: center;
+ text-align: center;
+}
+
+.CTA-slogan {
+font-size: 24px;
+font-weight: 600;
+line-height: 36.48px;
+letter-spacing: 0.16em;
+padding-bottom: 19px;
+}
+
+.CTA-caption {
+  /* background-color: #808f87; */
+}
+
+.CTA-timer {
+  background-color: orangered;
+}
+
+.timer-box {
+}
+
+.timer-day {
+}
+
+.timer-header {
+}
+
+.timer-sign {
+}
+
+.separator {
+}
+
+.timer-hour {
+}
+
+.timer-minute {
+}
+
+.timer-second {
 }
 
 /* footer */
