@@ -666,15 +666,6 @@ ul {
   width: 474px;
 }
 
-.gifts-menu-block {
-  padding: 12px 20px 12px 20px;
-  border-radius: 12px;
-  box-sizing: content-box;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .gifts-menu-item {
   font-size: 12px;
   font-weight: 600;
@@ -683,6 +674,22 @@ ul {
   text-align: left;
   gap: 8px;
   color: #FFFFFF;
+  padding: 12px 20px 12px 20px;
+  border-radius: 12px;
+  box-sizing: content-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gifts-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+}
+
+.item_all {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.3);
 }
 
 /* gifts section */
