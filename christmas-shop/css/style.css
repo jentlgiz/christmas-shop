@@ -86,7 +86,9 @@ ul {
 .gifts-container,
 .gift-work-img,
 .gift-health-img,
-.gift-harmony-img {
+.gift-harmony-img,
+.CTA-container,
+.CTA-background-image {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -195,7 +197,8 @@ ul {
 .about-container,
 .slider-container,
 .main,
-.best-gifts-container {
+.best-gifts-container,
+.CTA-container {
   background-color: #FF4646;
   background-image: url(../images/bg-snow.png);
 }
@@ -269,6 +272,7 @@ ul {
 .slider-section {
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .slider-section-caption {
@@ -276,13 +280,18 @@ ul {
   align-self: center;
 }
 
+.slider-row-section {
+  width: 1440px;
+  height: auto;
+  display: flex;
+}
+
 .slider-row {
   width: 1993px;
   display: flex;
+  overflow: hidden;
   gap: 20px;
   justify-content: flex-start;
-  overflow: hidden;
-  background-color: khaki;
   padding-top: 17px;
 }
 
@@ -295,7 +304,6 @@ ul {
   font-weight: 600;
   line-height: 97.52px;
   text-align: center;
-  background-color: #06A44F;
 }
 
 .slider-caption {
@@ -321,8 +329,7 @@ ul {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  border-radius: 20px;
-  overflow: hidden;
+  margin-left: 2.5px;
 }
 
 .text-dream {
@@ -414,12 +421,7 @@ ul {
 }
 
 .CTA-container {
-  background-image: url(../images/bg-snow.png);
   height: 668px;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-color: #FF4646;
   display: flex;
   justify-content: center;
   border-radius: 0px 0px 20px 20px;
@@ -428,9 +430,6 @@ ul {
 .CTA-background-image {
   background-image: url(../images/bg-forest.png);
   width: 1440px;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
   display: flex;
   justify-content: center;
 }
@@ -571,7 +570,6 @@ ul {
   justify-content: space-between;
   gap: 12px;
 }
-
 
 .telegram,
 .facebook,
