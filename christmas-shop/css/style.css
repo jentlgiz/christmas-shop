@@ -328,9 +328,12 @@ ul {
 
 .slider-button {
   display: flex;
+  justify-content: flex-end;
   gap: 20px;
+  padding-right: 83px;
+  padding-top: 21px;
+  padding-bottom: 21px;
   background-color: #FF4646;
-  height: 56px;
 }
 
 .slider-button_left, .slider-button_right {
@@ -364,6 +367,45 @@ ul {
   fill: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
 }
 
+.best-gifts {
+  background-color: #657cc8;
+}
+
+.best-gifts-section {
+  background-color: palevioletred;
+}
+
+.best-gifts-label {
+  background-color:#FF4646;
+  display: block;
+  justify-items: center;
+  padding-top: 100px;
+}
+
+.best-gifts-slogan {
+  padding-top: 10px;
+font-size: 24px;
+font-weight: 600;
+line-height: 36.48px;
+letter-spacing: 0.16em;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+
+/* .best-gifts-caption {
+  background-color: darkcyan;
+} */
+
+.best-gifts-row {
+  background-color: #FF4646;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 17px;
+}
+
 /* footer */
 
 .footer {
@@ -380,7 +422,6 @@ ul {
   gap: 12px;
   padding-top: 60px;
   padding-bottom: 68px;
-  cursor: pointer;
 }
 
 .footer-contacts {
