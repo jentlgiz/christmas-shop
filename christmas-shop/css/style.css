@@ -18,7 +18,9 @@ h2,
 h3,
 h4,
 h5,
-h6, p, a {
+h6,
+p,
+a {
   margin: 0;
   padding: 0;
 }
@@ -62,14 +64,29 @@ ul {
   letter-spacing: 0.18em;
 }
 
-.slogan, .header-logo, .header-menu-item, .button, .offer-work-title,
-.gifts-menu-item, .gift-work-title, .gift-health-title, .gift-harmony-title,
-.gift-text, .footer-text, .footer-slogan, .slider-text {
+.slogan,
+.header-logo,
+.header-menu-item,
+.button,
+.offer-work-title,
+.gifts-menu-item,
+.gift-work-title,
+.gift-health-title,
+.gift-harmony-title,
+.gift-text,
+.footer-text,
+.footer-slogan,
+.slider-text {
   text-transform: uppercase;
 }
 
-.main, .main-container, .about-img, .gifts-container,
-.gift-work-img, .gift-health-img, .gift-harmony-img {
+.main,
+.main-container,
+.about-img,
+.gifts-container,
+.gift-work-img,
+.gift-health-img,
+.gift-harmony-img {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -85,7 +102,8 @@ ul {
   color: #181C29;
 }
 
-.header-top, .header-logo {
+.header-top,
+.header-logo {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -136,7 +154,8 @@ ul {
 
 /* hero section */
 
-.main, .main-container {
+.main,
+.main-container {
   height: 524px;
   background-image: url(../images/bg-ball.png);
 }
@@ -173,7 +192,10 @@ ul {
 
 /* about section */
 
-.about-container, .slider-container, .main, .best-gifts-container {
+.about-container,
+.slider-container,
+.main,
+.best-gifts-container {
   background-color: #FF4646;
   background-image: url(../images/bg-snow.png);
 }
@@ -336,7 +358,8 @@ ul {
   background-color: #FF4646;
 }
 
-.slider-button_left, .slider-button_right {
+.slider-button_left,
+.slider-button_right {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -344,13 +367,14 @@ ul {
   width: 56px;
   border-radius: 20px;
   border: 1px solid;
-  color: #FFFFFF66;
+  color: #FFFFFF;
   text-align: center;
   transition: 0.5s;
   cursor: pointer;
 }
 
-.slider-button_left:hover, .slider-button_right:hover {
+.slider-button_left:hover,
+.slider-button_right:hover {
   color: #FFFFFF;
   background-color: #FFFFFF;
 }
@@ -363,7 +387,7 @@ ul {
   filter: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
 }
 
-.slider-svg_left:hover path{
+.slider-svg_left:hover path {
   fill: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
 }
 
@@ -381,13 +405,11 @@ ul {
 
 .best-gifts-slogan {
   padding-top: 10px;
-font-size: 24px;
-font-weight: 600;
-line-height: 36.48px;
-letter-spacing: 0.16em;
-text-align: center;
-text-underline-position: from-font;
-text-decoration-skip-ink: none;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  text-align: center;
 }
 
 /* .best-gifts-caption {
@@ -402,7 +424,7 @@ text-decoration-skip-ink: none;
   padding-bottom: 60px;
 }
 
-.CTA-container  {
+.CTA-container {
   background-image: url(../images/bg-snow.png);
   height: 668px;
   background-position: center;
@@ -430,50 +452,86 @@ text-decoration-skip-ink: none;
 }
 
 .CTA-wrapper {
- display: block;
- justify-content: center;
- text-align: center;
+  display: block;
+  justify-content: center;
+  text-align: center;
 }
 
 .CTA-slogan {
-font-size: 24px;
-font-weight: 600;
-line-height: 36.48px;
-letter-spacing: 0.16em;
-padding-bottom: 19px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  padding-bottom: 19px;
 }
 
-.CTA-caption {
-  /* background-color: #808f87; */
+/* .CTA-caption {
+  background-color: #808f87;
+} */
+
+.CTA-timer-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
 }
 
 .CTA-timer {
-  background-color: orangered;
-}
-
-.timer-box {
-}
-
-.timer-day {
-}
-
-.timer-header {
-}
-
-.timer-sign {
+  width: 344px;
+  height: 72px;
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 0.5;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  border-radius: 20px;
+  padding: 8px 12px 12px 12px;
 }
 
 .separator {
+  color: #FFFFFF;
+  width: 1px;
+  height: 20px;
+  border-radius: 1px;
 }
 
-.timer-hour {
+.timer-box {
+  width: 80px;
+  height: 52px;
+}
+
+.timer-header {
+  height: 36px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  text-align: center;
+  color: rgba(255, 255, 255, 1);
+}
+
+/*
+.timer-header h6 {
+  color: rgba(255, 255, 255, 1);
+} */
+
+.timer-sign {
+  height: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15.6px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* .timer-hour {
 }
 
 .timer-minute {
 }
 
 .timer-second {
-}
+} */
 
 /* footer */
 
@@ -533,7 +591,10 @@ padding-bottom: 19px;
 }
 
 
-.telegram, .facebook, .instagram, .twitter {
+.telegram,
+.facebook,
+.instagram,
+.twitter {
   display: flex;
   justify-content: center;
   width: 40px;
@@ -643,7 +704,9 @@ padding-bottom: 19px;
   background-image: url(../images/gift-for-harmony.png);
 }
 
-.gift-work-img, .gift-health-img, .gift-harmony-img {
+.gift-work-img,
+.gift-health-img,
+.gift-harmony-img {
   width: 310px;
   height: 230px;
 }
@@ -654,7 +717,9 @@ padding-bottom: 19px;
   border-radius: 20px;
 }
 
-.gift-work-title, .gift-health-title, .gift-harmony-title {
+.gift-work-title,
+.gift-health-title,
+.gift-harmony-title {
   font-size: 12px;
   font-weight: 600;
   line-height: 130%;
@@ -676,13 +741,14 @@ padding-bottom: 19px;
   color: #FF43F7;
 }
 
-.gift-text, .footer-slogan {
-font-size: 16px;
-font-weight: 600;
-line-height: 24.32px;
-letter-spacing: 0.08em;
-text-align: left;
-color: #181C29;
+.gift-text,
+.footer-slogan {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24.32px;
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: #181C29;
 }
 
 .gift-text {
