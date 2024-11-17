@@ -296,7 +296,6 @@ ul {
   line-height: 97.52px;
   text-align: center;
   background-color: #06A44F;
-  overflow: hidden;
 }
 
 .slider-caption {
@@ -391,12 +390,6 @@ ul {
   fill: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
 }
 
-/* .best-gifts-container {
-}
-
-.best-gifts-section {
-} */
-
 .best-gifts-label {
   display: block;
   justify-items: center;
@@ -411,10 +404,6 @@ ul {
   letter-spacing: 0.16em;
   text-align: center;
 }
-
-/* .best-gifts-caption {
-  background-color: darkcyan;
-} */
 
 .best-gifts-row {
   display: flex;
@@ -465,10 +454,6 @@ ul {
   padding-bottom: 19px;
 }
 
-/* .CTA-caption {
-  background-color: #808f87;
-} */
-
 .CTA-timer-wrapper {
   display: flex;
   justify-content: center;
@@ -479,7 +464,6 @@ ul {
   width: 344px;
   height: 72px;
   background: rgba(255, 255, 255, 0.4);
-  opacity: 0.5;
   display: flex;
   justify-content: center;
   text-align: center;
@@ -488,15 +472,17 @@ ul {
 }
 
 .separator {
-  color: #FFFFFF;
+  margin-top: 15px;
   width: 1px;
   height: 20px;
   border-radius: 1px;
+  background: rgba(255, 255, 255, 1);
 }
 
 .timer-box {
   width: 80px;
   height: 52px;
+  padding-left: 3px;
 }
 
 .timer-header {
@@ -509,11 +495,6 @@ ul {
   color: rgba(255, 255, 255, 1);
 }
 
-/*
-.timer-header h6 {
-  color: rgba(255, 255, 255, 1);
-} */
-
 .timer-sign {
   height: 16px;
   font-size: 12px;
@@ -522,6 +503,7 @@ ul {
   letter-spacing: 0.05em;
   text-align: center;
   text-transform: uppercase;
+  color: rgba(255, 255, 255, 1);
 }
 
 /* .timer-hour {
