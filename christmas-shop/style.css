@@ -393,8 +393,7 @@ ul {
   padding-bottom: 21px;
 }
 
-.slider-button_left,
-.slider-button_right {
+.slider-button_left,.slider-button_right {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -402,7 +401,7 @@ ul {
   width: 56px;
   border-radius: 20px;
   border: 1px solid;
-  color: #FFFFFF;
+  color: rgba(255, 255, 255, 0.4);
   background-color: #FF4646;
   text-align: center;
   transition: 0.5s;
@@ -411,6 +410,8 @@ ul {
 
 .slider-button_right {
   rotate:180deg;
+  color: #FFFFFF;
+  background-color: #FF4646;
 }
 
 .slider-button_left:hover,
@@ -418,6 +419,22 @@ ul {
   color: #FF4646;
   background-color: #FFFFFF;
 }
+
+.slider-button_left:active,
+.slider-button_right:active {
+  background-color: #FFFFFF;
+  color: #FF4646;
+}
+
+/* .slider-button_left:disabled {
+  background-color: #dfe60f;
+  opacity: 0.5;
+}
+
+.slider-button_left:disabled:hover {
+  background-color: #222222;
+  color: #ffffff;
+} */
 
 /* best gifts section */
 
