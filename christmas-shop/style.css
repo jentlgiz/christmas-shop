@@ -47,6 +47,7 @@ ul {
   margin: 0;
   padding: 0;
   list-style-type: none;
+  list-style: none;
 }
 
 .container {
@@ -139,27 +140,35 @@ ul {
   margin-left: 20px;
 }
 
-.header-menu {
-  padding-bottom: 15px;
-}
-
 .header-menu-list {
-  padding-top: 12px;
   display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 12px;
   width: 376px;
   justify-content: space-between;
 }
 
+.header-menu {
+  padding-bottom: 15px;
+}
+
 .header-menu-item {
-  padding: 12px 20px 12px 20px;
-  background-color: hsl(0, 0%, 100%);
+  color: #181C29;
   border-radius: 12px;
+  padding: 12px 20px 12px 12px;
   max-width: 78px;
   text-decoration: none;
-  color: #181C29;
   letter-spacing: 0.05em;
   line-height: 1.3;
   box-sizing: content-box;
+  list-style-type: none;
+  cursor: pointer;
+}
+
+.header-menu-item:hover {
+  background-color: rgba(255, 70, 70, 0.1);
+  color: #FF4646;
 }
 
 /* hero section */
@@ -397,17 +406,7 @@ ul {
   background-color: #FFFFFF;
 }
 
-.slider-svg_right {
-  transform: rotate(180deg);
-}
-
-.slider-svg_left:hover {
-  filter: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
-}
-
-.slider-svg_left:hover path {
-  fill: invert(50%) sepia(96%) saturate(4346%) hue-rotate(336deg) brightness(104%) contrast(106%);
-}
+/* best gifts section */
 
 .best-gifts-label {
   display: block;
