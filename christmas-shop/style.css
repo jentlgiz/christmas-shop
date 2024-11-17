@@ -197,6 +197,11 @@ ul {
   letter-spacing: 0.05em;
   text-align: center;
   margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.button a:visited {
+  color: #FFFFFF;
 }
 
 /* about section */
