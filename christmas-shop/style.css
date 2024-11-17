@@ -543,6 +543,11 @@ ul {
   padding-bottom: 68px;
 }
 
+.footer-section a {
+  cursor: pointer;
+  color: #181C29
+}
+
 .footer-contacts {
   background-color: #ECF3F8;
   width: 417.33px;
