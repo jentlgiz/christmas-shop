@@ -1,4 +1,5 @@
 @import 'node_modules/modern-normalize/modern-normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* common */
 
@@ -190,7 +191,6 @@ ul {
   height: 56px;
   border-radius: 20px;
   background-color: #181C29;
-  color: #FFFFFF;
   font-size: 12px;
   font-weight: 600;
   line-height: 56px;
@@ -373,7 +373,6 @@ ul {
   padding-right: 83px;
   padding-top: 21px;
   padding-bottom: 21px;
-  background-color: #FF4646;
 }
 
 .slider-button_left,
@@ -386,6 +385,7 @@ ul {
   border-radius: 20px;
   border: 1px solid;
   color: #FFFFFF;
+  background-color: #FF4646;
   text-align: center;
   transition: 0.5s;
   cursor: pointer;
@@ -393,7 +393,7 @@ ul {
 
 .slider-button_left:hover,
 .slider-button_right:hover {
-  color: #FFFFFF;
+  color: #FF4646;
   background-color: #FFFFFF;
 }
 
