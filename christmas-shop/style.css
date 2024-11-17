@@ -8,6 +8,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: "Montserrat", serif;
@@ -162,7 +166,7 @@ ul {
 .main,
 .main-container {
   height: 524px;
-  background-image: url(../images/bg-ball.png);
+  background-image: url(./images/bg-ball.png);
 }
 
 .main {
@@ -203,7 +207,7 @@ ul {
 .best-gifts-container,
 .CTA-container {
   background-color: #FF4646;
-  background-image: url(../images/bg-snow.png);
+  background-image: url(./images/bg-snow.png);
 }
 
 .about-container {
@@ -256,7 +260,7 @@ ul {
   width: 639px;
   height: 528px;
   border-radius: 20px;
-  background-image: url(../images/santa.png);
+  background-image: url(./images/santa.png);
 }
 
 .santa-img {
@@ -340,20 +344,20 @@ ul {
 }
 
 .snowman-img {
-  background-image: url(../images/snowman.png);
+  background-image: url(./images/snowman.png);
 }
 
 .tree-img {
-  background-image: url(../images/christmas-tree.png);
+  background-image: url(./images/christmas-tree.png);
 }
 
 .ball-img {
-  background-image: url(../images/christmas-tree-ball.png);
+  background-image: url(./images/christmas-tree-ball.png);
   overflow: hidden;
 }
 
 .house-img {
-  background-image: url(../images/fairytale-house.png);
+  background-image: url(./images/fairytale-house.png);
   display: none;
 }
 
@@ -431,7 +435,7 @@ ul {
 }
 
 .CTA-background-image {
-  background-image: url(../images/bg-forest.png);
+  background-image: url(./images/bg-forest.png);
   width: 1440px;
   display: flex;
   justify-content: center;
@@ -597,7 +601,7 @@ ul {
 /* gifts header */
 
 .gifts-container {
-  background-image: url(../images/bg-garland.png);
+  background-image: url(./images/bg-garland.png);
   background-color: #FF4646;
   border-radius: 20px 20px 0px 0px;
   background-repeat: no-repeat;
@@ -675,15 +679,15 @@ ul {
 }
 
 .gift-work-img {
-  background-image: url(../images/gift-for-work.png);
+  background-image: url(./images/gift-for-work.png);
 }
 
 .gift-health-img {
-  background-image: url(../images/gift-for-health.png);
+  background-image: url(./images/gift-for-health.png);
 }
 
 .gift-harmony-img {
-  background-image: url(../images/gift-for-harmony.png);
+  background-image: url(./images/gift-for-harmony.png);
 }
 
 .gift-work-img,

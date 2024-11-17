@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="./assets/snowflake.svg">
-<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./style.css">
 <link rel="stylesheet" href="node_modules/modern-normalize/modern-normalize.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,18 +38,14 @@
         >
         <nav class="header-menu">
           <div class="header-menu-list">
-            <a class="header-menu-item item_gifts" href="#"
-              ><span class="header-item-block">gifts</span></a
-            >
-            <a class="header-menu-item item_about" href="#"
-              ><span class="header-item-block">about</span></a
-            >
-            <a class="header-menu-item item_best" href="#"
-              ><span class="header-item-block">best</span></a
-            >
-            <a class="header-menu-item item_contacts" href="#"
-              ><span class="header-item-block">contacts</span></a
-            >
+            <a href="./gifts.html" class="header-menu-item item_gifts">
+              <span class="header-item-block">gifts</span></a>
+            <a href="#about_gifts" class="header-menu-item item_about">
+              <span class="header-item-block">about</span></a>
+            <a href="#best_gifts" class="header-menu-item item_best">
+              <span class="header-item-block">best</span></a>
+            <a href="#footer_contacts" class="header-menu-item item_contacts">
+              <span class="header-item-block">contacts</span></a>
           </div>
         </nav>
       </div>
@@ -64,7 +60,7 @@
         </div>
       </div>
     </main>
-    <section class="about-container container">
+    <section id="about_gifts" class="about-container container">
       <div class="about-content">
       <div class="about-section">
         <div class="caption about-caption">About</div>
@@ -102,7 +98,7 @@
         </div>
       </section>
     </section>
-    <section class="best-gifts-container container">
+    <section id="best_gifts" class="best-gifts-container container">
       <div class="best-gifts-section">
         <div class="best-gifts-label">
           <p class="caption best-gifts-caption">Best Gifts</p>
@@ -182,7 +178,7 @@
       </section>
     </section>
     </section>
-    <footer class="footer container">
+    <footer id="footer_contacts" class="footer container">
       <div class="footer-section">
         <a class="footer-contacts">
           <svg width="81" height="78" viewBox="0 0 81 78" fill="none" xmlns="http://www.w3.org/2000/svg">
