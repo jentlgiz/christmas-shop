@@ -81,7 +81,6 @@ ul {
 .main,
 .main-container,
 .about-img,
-.gifts-container,
 .gift-work-img,
 .gift-health-img,
 .gift-harmony-img,
@@ -176,7 +175,6 @@ ul {
   list-style-type: none;
 }
 
-
 /* hero section */
 
 .main,
@@ -239,7 +237,6 @@ ul {
   margin-top: 5px;
 }
 
-
 /* about section */
 
 .about-container,
@@ -255,6 +252,19 @@ ul {
   padding-top: 60px;
   display: flex;
   justify-content: center;
+  background-position: center 0px;
+  background-size: 108%;
+}
+
+.slider-container {
+  background-position: center 0px;
+  background-size: 108%;
+}
+
+.best-gifts-container {
+  background-position: center 0px;
+  background-size: 110%;
+  background-position: -5px 10px;
 }
 
 .about-content {
