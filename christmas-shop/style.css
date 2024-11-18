@@ -392,7 +392,7 @@ ul {
   color: rgba(255, 255, 255, 0.4);
   background-color: #FF4646;
   text-align: center;
-  transition: 0.5s;
+  transition: 0.4s;
   cursor: pointer;
 }
 
@@ -612,6 +612,14 @@ ul {
   justify-content: center;
   width: 40px;
   height: 40px;
+  color: #181C29;
+}
+
+.telegram:hover,
+.facebook:hover,
+.instagram:hover,
+.twitter:hover {
+  color: #FF4646;
 }
 
 .design-copyright {
@@ -621,6 +629,10 @@ ul {
 .design-author {
   padding-top: 13px;
   color: #181C29;
+}
+
+.design-author:hover {
+  color: #FF4646;
 }
 
 /* gifts page */
@@ -680,6 +692,7 @@ ul {
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: 0.4s;
 }
 
 .gifts-menu-item:hover {
