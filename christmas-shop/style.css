@@ -73,7 +73,8 @@ ul {
   letter-spacing: 0.18em;
 }
 
-.caption, .text {
+.caption,
+.text {
   text-transform: none;
 }
 
@@ -144,8 +145,9 @@ ul {
 .header-menu-item {
   color: #181C29;
   border-radius: 12px;
-  padding: 12px 20px 12px 12px;
+  padding: 12px 20px 12px 20px;
   max-width: 78px;
+  align-self: center;
   text-decoration: none;
   letter-spacing: 0.05em;
   line-height: 1.3;
@@ -381,7 +383,8 @@ ul {
   padding-bottom: 21px;
 }
 
-.slider-button_left,.slider-button_right {
+.slider-button_left,
+.slider-button_right {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -397,7 +400,7 @@ ul {
 }
 
 .slider-button_right {
-  rotate:180deg;
+  rotate: 180deg;
   color: #FFFFFF;
   background-color: #FF4646;
 }
@@ -631,13 +634,18 @@ ul {
 }
 
 .design-copyright {
-  padding-top: 9px;
+  padding-top: 7px;
 }
 
 .design-author {
-  padding-top: 13px;
+  padding-top: 15px;
   color: #181C29;
   transition: 0.4s;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.05em;
+  text-align: center;
 }
 
 .design-author:hover {
@@ -665,7 +673,11 @@ ul {
   width: 426px;
   height: 144px;
   text-align: center;
-  margin-top: 38px;
+  margin-top: 60px;
+}
+
+.callus_text {
+  padding-top: 15px;
 }
 
 /* gifts menu bar */
