@@ -708,8 +708,19 @@ ul {
 .gift-card {
   width: 310px;
   height: 342px;
-  background-color: #ECF3F8;
   border-radius: 20px;
+}
+
+.gift-card-more {
+  border-radius: 20px;
+  background-color: rgba(236, 243, 248, 1);
+  color: #181C29;
+  transition: 0.4s;
+}
+
+.gift-card-more:hover {
+  background-color: rgba(236, 243, 248, 1);
+  color: #FF4646;
 }
 
 .gift-work-img {
@@ -768,7 +779,6 @@ ul {
   line-height: 24.32px;
   letter-spacing: 0.08em;
   text-align: left;
-  color: #181C29;
 }
 
 .gift-text {
