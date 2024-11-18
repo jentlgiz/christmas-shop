@@ -177,11 +177,15 @@ ul {
 
 .main-section-wrapper {
   display: block;
-  max-width: 430px;
+  max-width: 429px;
+  max-height: 404px;
+  gap: 12px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   position: absolute;
-  top: 50%;
+  top: 49%;
   left: 50%;
-  transform: translate(-50%, -52%);
+  transform: translate(-50%, -51%);
   text-align: center;
 }
 
@@ -197,7 +201,7 @@ ul {
   line-height: 56px;
   letter-spacing: 0.05em;
   text-align: center;
-  margin-bottom: 16px;
+  margin-bottom: 9px;
   cursor: pointer;
   transition: 0.4s;
 }
@@ -209,6 +213,15 @@ ul {
 .button:hover {
   background: #FFFFFF;
   color: rgba(24, 28, 41, 1);
+}
+
+.hero-h1 {
+  margin-bottom: 12px;
+  padding-top: 10px;
+}
+
+.hero-caption-1 {
+  margin-top: 5px;
 }
 
 
@@ -312,12 +325,14 @@ ul {
   overflow: hidden;
   gap: 20px;
   justify-content: flex-start;
-  padding-top: 17px;
+  padding-top: 18px;
 }
 
 .slider-text {
   width: auto;
   display: flex;
+  padding-top: 3px;
+  padding-left: 3px;
   align-self: center;
   color: #ECF3F8;
   font-size: 80px;
@@ -329,11 +344,16 @@ ul {
 .slider-caption {
   display: flex;
   justify-content: center;
-  padding-right: 55px;
+  padding-right: 78px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.05em;
+  text-align: center;
 }
 
 .slider-slogan {
-  padding-top: 10px;
+  padding-top: 13px;
   padding-right: 75px;
   font-size: 24px;
   font-weight: 600;
@@ -349,7 +369,8 @@ ul {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  margin-left: 2.5px;
+  margin-left: 1px;
+  background-color: ghostwhite;
 }
 
 .text-dream {
@@ -417,26 +438,21 @@ ul {
   color: #FF4646;
 }
 
-/* .slider-button_left:disabled {
-  background-color: #dfe60f;
-  opacity: 0.5;
-}
-
-.slider-button_left:disabled:hover {
-  background-color: #222222;
-  color: #ffffff;
-} */
-
 /* best gifts section */
+
+.best-gifts-section {
+  padding-top: 49px;
+}
 
 .best-gifts-label {
   display: block;
   justify-items: center;
-  padding-top: 100px;
+  padding-top: 46px;
 }
 
 .best-gifts-slogan {
   padding-top: 10px;
+  padding-left: 5px;
   font-size: 24px;
   font-weight: 600;
   line-height: 36.48px;
@@ -448,7 +464,7 @@ ul {
   display: flex;
   justify-content: center;
   gap: 12px;
-  padding-top: 17px;
+  padding-top: 19px;
   padding-bottom: 60px;
 }
 
@@ -483,6 +499,10 @@ ul {
   line-height: 36.48px;
   letter-spacing: 0.16em;
   padding-bottom: 19px;
+}
+
+.CTA-caption {
+  padding-top: 5px;
 }
 
 .CTA-timer-wrapper {
