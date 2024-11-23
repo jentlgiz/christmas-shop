@@ -17,6 +17,8 @@ body {
   min-width: 320px;
   min-height: 100vh;
   text-transform: uppercase;
+  margin: 0 auto;
+  padding: 0 auto;
 }
 
 h1,
@@ -31,10 +33,9 @@ p {
 }
 
 a,
-a:visited {
+a:visited, li, ul {
   text-decoration: none;
-  margin: 0;
-  padding: 0;
+  list-style-type: none;
 }
 
 img {
@@ -42,41 +43,26 @@ img {
   max-width: 100%;
 }
 
-ul {
-  margin: 0;
-  padding: 0;
+main {
+  margin: 0 auto;
+  padding: 0 auto;
 }
 
-li {
-  list-style-type: none;
-  list-style: none;
+.container, .footer, .header {
+  max-width: 1440px;
+  max-height: 524px;
+  padding-left: 82px;
+  padding-right: 82px;
+  margin: 0 auto;
 }
 
 .container {
-  max-width: 1440px;
-  max-height: 524px;
-  margin: auto;
-}
-
-.wrapper {
-  max-width: 1276px;
-  max-height: 528px;
-}
-
-.hero_section,
-.about_section,
-.slider_section,
-.best-gifts_section,
-.CTA_section {
   background-image: url(../christmas-shop/images/bg-snow.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   background-color: #FF4646;
-  /* padding-left: 8px;
-  padding-right: 8px;
-  padding-top: 60px;
-  padding-bottom: 60px; */
+  border-radius: 20px;
 }
 
 .hero_section {
@@ -96,97 +82,75 @@ li {
 .slogan {
   font-size: 32px;
   color: #FFFFFF;
+  font-family: Montserrat;
   font-weight: 600;
   line-height: 150%;
   letter-spacing: 0.18em;
 }
 
-/*
-
-.main,
-.main-container,
-.about-img,
-.gift-work-img,
-.gift-health-img,
-.gift-harmony-img,
-.CTA-container,
-.CTA-background-image {
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-
 /* header */
 
-/* .header {
-  max-height: 64px;
+header {
+  margin: 0 auto;
   font-size: 12px;
   font-weight: 600;
   line-height: 15.6px;
   color: #181C29;
 }
 
-.header-top,
-.header-logo {
+.header_section {
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  padding: 12px 0px 11.5px 20px;
 }
 
-.header-top {
-  max-width: 1276px;
-  margin: 0 auto;
-  padding-bottom: 5px;
-}
-
-.header-logo {
-  gap: 8px;
-  padding-bottom: 3px;
-  text-decoration: none;
-  color: #181C29;
-  letter-spacing: 0.05em;
-}
-
-.logo-icon {
-  width: 24px;
-  height: 24px;
-  margin-left: 20px;
-}
-
-.header-menu-list {
+.header_nav {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 8px;
-  padding-top: 12px;
-  width: 376px;
-  justify-content: space-between;
+  padding: 12px 0px 12px 0px;
 }
 
-.header-menu {
-  padding-bottom: 15px;
-}
-
-.header-menu-item {
+.header_item {
   color: #181C29;
+  font-family: Montserrat;
   border-radius: 12px;
   padding: 12px 20px 12px 20px;
   max-width: 78px;
   align-self: center;
-  text-decoration: none;
   letter-spacing: 0.05em;
-  line-height: 1.3;
   box-sizing: content-box;
-  list-style-type: none;
-  cursor: pointer;
   transition: 0.4s;
 }
 
-.header-menu-item:hover {
+.logo {
+  max-height: 40px;
+  max-width: 141px;
+  border-radius: 12px;
+  padding-top: 8px;
+}
+
+.logo-icon {
+  margin-right: 8px;
+}
+
+.logo_item {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  text-decoration: none;
+  color: #181C29;
+  font-family: Montserrat;
+  letter-spacing: 0.05em;
+  line-height: 15.6px;
+}
+
+.header_item:hover {
   background-color: rgba(255, 70, 70, 0.1);
   color: #FF4646;
 }
 
-.item_gifts {
+/* .header_nav:first-child {
   background-color: rgba(255, 70, 70, 0.1);
   color: #FF4646;
   border-radius: 12px;
@@ -201,6 +165,23 @@ li {
   cursor: default;
   pointer-events: none;
 } */
+
+/*
+.item_gifts {
+  background-color: rgba(255, 70, 70, 0.1);
+  color: #FF4646;
+  border-radius: 12px;
+  padding: 12px 20px 12px 20px;
+  max-width: 78px;
+  align-self: center;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  line-height: 1.3;
+  box-sizing: content-box;
+  list-style-type: none;
+  cursor: default;
+  pointer-events: none;
+}  */
 
 /* hero section */
 /*
