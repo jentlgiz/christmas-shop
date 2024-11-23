@@ -1,8 +1,19 @@
+@import 'node_modules/modern-normalize/modern-normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 @media (max-width: 768px) {
     .container, .footer, .header {
-        max-width: 764px;
+        max-width: 768px;
         max-height: 524px;
-        padding: 0px 8px 0px 8px;
+        margin: 0 auto;
+    }
+
+    .header_section {
+        padding: 8.5px 11px 13px 28px;
+    }
+
+    .logo {
+        padding: 2px 1px 8px 0px;
     }
 
     .header_nav {
@@ -16,5 +27,6 @@
         justify-content: center;
         background-color: white;
         border: 0;
+        padding-bottom: 7px;
     }
 }
