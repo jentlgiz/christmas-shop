@@ -150,6 +150,12 @@ header {
   color: #FF4646;
 }
 
+.header_button {
+  display: none;
+}
+
+
+
 /* .header_nav:first-child {
   background-color: rgba(255, 70, 70, 0.1);
   color: #FF4646;
@@ -185,11 +191,6 @@ header {
 
 /* hero section */
 /*
-.main,
-.main-container {
-  height: 524px;
-  background-image: url(./images/bg-ball.png);
-}
 
 .main {
   border-radius: 20px 20px 0 0;

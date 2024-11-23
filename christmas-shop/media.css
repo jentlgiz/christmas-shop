@@ -1,0 +1,20 @@
+@media (max-width: 768px) {
+    .container, .footer, .header {
+        max-width: 764px;
+        max-height: 524px;
+        padding: 0px 8px 0px 8px;
+    }
+
+    .header_nav {
+        display: none;
+    }
+
+    .header_button {
+        display: flex;
+        gap: 8px;
+        flex-direction: column-reverse;
+        justify-content: center;
+        background-color: white;
+        border: 0;
+    }
+}
