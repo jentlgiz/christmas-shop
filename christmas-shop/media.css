@@ -2,9 +2,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 @media (max-width: 768px) {
+     .main {
+        margin: 0 auto;
+        padding: 0 auto;
+        border-radius: 20px 20px 0px 0px;
+     }
+
     .container, .footer, .header {
         max-width: 768px;
-        max-height: 524px;
+        max-height: auto;
         margin: 0 auto;
     }
 
@@ -29,4 +35,53 @@
         border: 0;
         padding-bottom: 7px;
     }
+
+    .the-content button:hover {
+        display: none;
+    }
+
+    .about_section {
+        display: flex;
+        flex-direction: column;
+        padding: 60px 8px 60px 8px;
+        background-image: url(./images/bg-snow.png);
+        background-position: center 0px;
+        background-size: 108%;
+      }
+
+      .about_box {
+        max-height: 528px;
+        background-color: #FFFFFF;
+        border-radius: 20px;
+        display: grid;
+        grid-template-rows: 528px 528px;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about_description p {
+        color:#FF4646;
+      }
+
+      .about_description h2 {
+        color: #181C29;
+      }
+
+      .about_description {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0px 60px 0px 60px;
+      }
+
+      .about_img {
+        background-image: url(./images/santa.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        border-radius: 20px;
+        max-height: 528px;
+      }
+
+      
 }
