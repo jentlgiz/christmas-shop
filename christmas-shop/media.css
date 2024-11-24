@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 @media (max-width: 768px) {
-     .main {
+    .main {
         margin: 0 auto;
         padding: 0 auto;
         border-radius: 20px 20px 0px 0px;
@@ -16,6 +16,21 @@
 
     .header_section {
         padding: 8.5px 11px 13px 28px;
+    }
+
+    .hero-container_img {
+        max-width: 1440px;
+        max-height: 524px;
+        background-image: url(../christmas-shop/images/bg-snow.png);
+        background-position: center 0px;
+    }
+
+    .hero_section {
+        display: flex;
+        justify-content: center;
+        background-image: url(../christmas-shop/images/bg-ball.png);
+        background-position: center;
+        padding: 60px;
     }
 
     .logo {
@@ -36,7 +51,7 @@
         padding-bottom: 7px;
     }
 
-    .the-content button:hover {
+    .the-content_button:hover {
         display: none;
     }
 
@@ -83,5 +98,4 @@
         max-height: 528px;
       }
 
-      
 }
