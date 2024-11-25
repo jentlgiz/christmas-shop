@@ -163,4 +163,18 @@
         display: flex;
         gap: 12px;
       }
+
+      .gifts-container {
+        background-image: url(./images/bg-garland.png);
+        background-position: center -1px;
+        background-size: 101%;
+        border-radius: 20px 20px 0px 0px;
+        background-repeat: no-repeat;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
 }
+
