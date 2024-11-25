@@ -44,7 +44,7 @@ img {
 }
 
 main {
-  border-radius: 20px 20px 0px 0px;
+  border-radius: 20px;
 }
 
 .container, .footer, .header {
@@ -488,90 +488,29 @@ header {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 120px 0px 120px 0px;
+  padding: 120px 0px 119.5px 0px;
 }
 
 .CTA_box {
-  max-width: 426px;
-  max-height: 428px;
-  background-color: khaki;
+  max-width: 430px;
+  max-height: 435px;
   display: flex;
   flex-direction: column;
+  text-align: center;
   gap: 20px;
-  padding: 60px 0px 60px 0px;
+  padding: 60px 0px 0px 0px;
 }
 
-/*
-.CTA_box .slogan-header {
-  padding-left: 30px;
-} */
-
+.CTA_box .content_button {
+  align-self: center;
+}
 
 .CTA-timer_wrapper {
-  background-color: plum;
-}
-
-.CTA-timer {
-  background-color: saddlebrown;
   display: flex;
-}
-
-
-
-
-/*
-.CTA-container {
-  height: 668px;
-  display: flex;
-  justify-content: center;
-  border-radius: 0px 0px 20px 20px;
-}
-
-.CTA-background-image {
-  background-image: url(./images/bg-forest.png);
-  width: 1440px;
-  display: flex;
-  justify-content: center;
-}
-
-.CTA-section {
-  max-width: 426px;
-  margin-top: 180px;
-}
-
-.CTA-wrapper {
-  display: block;
-  justify-content: center;
-  text-align: center;
-}
-
-.CTA-slogan {
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 36.48px;
-  letter-spacing: 0.16em;
-  padding-bottom: 19px;
-}
-
-.CTA-caption {
-  padding-top: 5px;
-}
-
-.CTA-timer-wrapper {
-  display: flex;
-  justify-content: center;
-  padding-top: 8px;
-}
-
-.CTA-timer {
-  width: 344px;
-  height: 72px;
-  background: rgba(255, 255, 255, 0.4);
-  display: flex;
-  justify-content: center;
-  text-align: center;
+  align-self: center;
   border-radius: 20px;
-  padding: 8px 12px 12px 12px;
+  padding-top: 5px;
+  padding-bottom: 60px;
 }
 
 .separator {
@@ -582,40 +521,23 @@ header {
   background: rgba(255, 255, 255, 1);
 }
 
+.CTA-timer {
+  background-color: rgba(255, 255, 255, 0.4);
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+  width: 344px;
+  height: 72px;
+  padding: 8px 12px 12px 12px;
+}
+
 .timer-box {
   width: 80px;
   height: 52px;
-  padding-left: 3px;
-}
-
-.timer-header {
-  height: 36px;
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 36.48px;
-  letter-spacing: 0.16em;
+  display: flex;
+  flex-direction: column;
   text-align: center;
-  color: rgba(255, 255, 255, 1);
 }
-
-.timer-sign {
-  height: 16px;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 15.6px;
-  letter-spacing: 0.05em;
-  text-align: center;
-  color: rgba(255, 255, 255, 1);
-}
-
-/* .timer-hour {
-}
-
-.timer-minute {
-}
-
-.timer-second {
-} */
 
 /* footer */
 

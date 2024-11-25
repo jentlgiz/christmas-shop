@@ -151,4 +151,10 @@
         display: none;
       }
 
+      .CTA-container_img {
+        background-image: url(./images/bg-snow.png);
+        background-size: 208%;
+        background-position: center 0px;
+      }
+
 }
