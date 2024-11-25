@@ -217,13 +217,17 @@ header {
   padding: 60px;
 }
 
+.hero-slogan {
+  text-align: center;
+}
+
 .hero_box {
   display: flex;
   gap: 12px;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  max-width: 428px;
+  max-width: 430px;
   max-height: 404px;
   padding: 60px 0px 60px 0px;
 }

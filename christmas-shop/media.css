@@ -178,3 +178,48 @@
       }
 }
 
+@media (max-width: 380px) {
+
+  .hero_box {
+    width: 380px;
+    height: 572px;
+  }
+
+  .about_box {
+    max-height: 880px;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 0px 0px 0px;
+  }
+
+  .about_img {
+    height: 528px;
+  }
+
+  .slider_row {
+    max-width: 1993px;
+    display: grid;
+    grid-template-columns: 787px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+    overflow: hidden;
+  }
+
+  .best-gifts_row {
+    display: grid;
+    grid-template-columns: 310px;
+    justify-content: center;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-contacts {
+    width: 364px;
+    height: 204px;
+    display: flex;
+    gap: 12px;
+  }
+}
+
