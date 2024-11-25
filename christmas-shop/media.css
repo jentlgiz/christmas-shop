@@ -134,4 +134,22 @@
         display: none;
       }
 
+      .best-gifts_section {
+        background-position: center 3px;
+        background-size: 283%;
+      }
+
+      .best-gifts_row {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+        padding-top: 20px;
+      }
+
+      .gift_card:hover {
+        display: none;
+      }
+
 }
