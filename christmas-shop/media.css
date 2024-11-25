@@ -11,7 +11,7 @@
     .container, .footer, .header {
         max-width: 768px;
         max-height: auto;
-        margin: 0 auto;
+        margin: 0;
     }
 
     .header_section {
@@ -19,8 +19,6 @@
     }
 
     .hero-container_img {
-        max-width: 1440px;
-        max-height: 524px;
         background-image: url(../christmas-shop/images/bg-snow.png);
         background-position: center 0px;
     }
@@ -30,7 +28,6 @@
         justify-content: center;
         background-image: url(../christmas-shop/images/bg-ball.png);
         background-position: center;
-        padding: 60px;
     }
 
     .logo {
@@ -49,10 +46,6 @@
         background-color: white;
         border: 0;
         padding-bottom: 7px;
-    }
-
-    .the-content_button:hover {
-        display: none;
     }
 
     .about_section {
@@ -129,11 +122,6 @@
         padding-right: 2px;
       }
 
-      .slider-button_right:hover,
-      .slider-button_left:hover {
-        display: none;
-      }
-
       .best-gifts_section {
         background-position: center 3px;
         background-size: 283%;
@@ -147,8 +135,9 @@
         padding-top: 20px;
       }
 
-      .gift_card:hover {
-        display: none;
+      .CTA_section {
+        background-position: center 0px;
+        padding: 123px 0px 116px 0px;
       }
 
       .CTA-container_img {
@@ -157,4 +146,21 @@
         background-position: center 0px;
       }
 
+      .footer-section {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .footer-contacts {
+        background-color: rgba(236, 243, 248, 1);
+        color: #181C29;
+        border-radius: 20px;
+        padding: 20px;
+        width: 752px;
+        height: 204px;
+        display: flex;
+        gap: 12px;
+      }
 }
