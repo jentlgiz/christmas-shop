@@ -441,7 +441,8 @@ header {
 }
 
 .best-gifts_row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 310px 310px 310px 310px;
   justify-content: center;
   gap: 12px;
   padding-top: 20px;
