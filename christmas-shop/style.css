@@ -56,7 +56,8 @@ main {
   background-color: #FF4646;
 }
 
-.hero-container_img, .hero_section, .about_img, .slider_pic, .container {
+.hero-container_img, .hero_section,
+.about_img, .slider_pic, .container {
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -91,7 +92,6 @@ main {
   font-weight: 600;
   line-height: 152%;
   letter-spacing: 0.08em;
-  /* color: #181C29; */
 }
 
 /* header 4 */
@@ -218,7 +218,7 @@ header {
   padding: 60px;
 }
 
-.the-content {
+.hero_box {
   display: flex;
   gap: 12px;
   flex-direction: column;
@@ -229,7 +229,7 @@ header {
   padding: 60px 0px 60px 0px;
 }
 
-.the-content_button {
+.content_button {
   display: inline-block;
   width: 235px;
   height: 56px;
@@ -242,44 +242,11 @@ header {
   text-transform: uppercase;
 }
 
-.the-content button:hover {
+.content_button:hover {
   background: #FFFFFF;
   color: rgba(24, 28, 41, 1);
   border: 0;
 }
-
-/* .header_nav:first-child {
-  background-color: rgba(255, 70, 70, 0.1);
-  color: #FF4646;
-  border-radius: 12px;
-  padding: 12px 20px 12px 20px;
-  max-width: 78px;
-  align-self: center;
-  text-decoration: none;
-  letter-spacing: 0.05em;
-  line-height: 1.3;
-  box-sizing: content-box;
-  list-style-type: none;
-  cursor: default;
-  pointer-events: none;
-} */
-
-/*
-.item_gifts {
-  background-color: rgba(255, 70, 70, 0.1);
-  color: #FF4646;
-  border-radius: 12px;
-  padding: 12px 20px 12px 20px;
-  max-width: 78px;
-  align-self: center;
-  text-decoration: none;
-  letter-spacing: 0.05em;
-  line-height: 1.3;
-  box-sizing: content-box;
-  list-style-type: none;
-  cursor: default;
-  pointer-events: none;
-}  */
 
 /* about section */
 
@@ -459,6 +426,7 @@ header {
 
 .gift_card:hover {
   color: #FF4646;
+  transition: 0.5s;
 }
 
 .gift_description {
@@ -502,6 +470,54 @@ header {
 .gift-harmony_title {
   color: #FF43F7;
 }
+
+/* cta section */
+
+.CTA-container_img {
+  background-image: url(./images/bg-snow.png);
+  background-size: 111%;
+  background-position: center 0px;
+}
+
+.CTA_section {
+  background-image: url(./images/bg-forest.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center -1px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 0px 120px 0px;
+}
+
+.CTA_box {
+  max-width: 426px;
+  max-height: 428px;
+  background-color: khaki;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 60px 0px 60px 0px;
+}
+
+/*
+.CTA_box .slogan-header {
+  padding-left: 30px;
+} */
+
+
+.CTA-timer_wrapper {
+  background-color: plum;
+}
+
+.CTA-timer {
+  background-color: saddlebrown;
+  display: flex;
+}
+
+
+
 
 /*
 .CTA-container {
