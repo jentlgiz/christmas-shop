@@ -60,8 +60,8 @@
         flex-direction: column;
         padding: 60px 8px 60px 8px;
         background-image: url(./images/bg-snow.png);
-        background-position: center 0px;
-        background-size: 108%;
+        background-position: center 2px;
+        background-size: 202%;
       }
 
       .about_box {
@@ -90,12 +90,12 @@
       }
 
       .about_img {
-        background-image: url(./images/santa.png);
-        background-repeat: no-repeat;
         background-position: center;
-        background-size: cover;
-        border-radius: 20px;
-        max-height: 528px;
+        background-size: 170%;
+      }
+
+      .slider_section {
+        background-position: center;
       }
 
       .slider_box {
@@ -126,7 +126,7 @@
 
       .slider_button {
         padding-top: 20px;
-        padding-right: 16px;
+        padding-right: 2px;
       }
 
       .slider-button_right:hover,

@@ -334,7 +334,6 @@ header {
 .slider_box {
   display: flex;
   flex-direction: column;
-  align-items: center;
   overflow: hidden;
   padding: 60px 8px 60px 8px;
 }
@@ -349,7 +348,7 @@ header {
 .slider_row {
   max-width: 1993px;
   display: grid;
-  grid-template-columns: 338px 184px 200px 330px 200px 224px 200px 315px 200px;
+  grid-template-columns: 55px 184px 200px 330px 200px 224px 200px 315px 200px;
   gap: 20px;
   padding-top: 20px;
 }
@@ -383,11 +382,11 @@ header {
 }
 
 .slider_button {
-  width: 1276px;
   display: flex;
+  align-self: flex-end;
   gap: 20px;
-  justify-content: flex-end;
   padding-top: 20px;
+  padding-right: 74px;
 }
 
 .slider-button_left,
