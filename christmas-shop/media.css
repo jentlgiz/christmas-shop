@@ -98,4 +98,40 @@
         max-height: 528px;
       }
 
+      .slider_box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      .slider_label {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .slider_row {
+        max-width: 1993px;
+        display: grid;
+        grid-template-columns: 593px 184px 200px 330px 200px 224px 200px 315px 200px;
+        gap: 20px;
+        padding-top: 20px;
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      .slider_button {
+        padding-top: 20px;
+        padding-right: 16px;
+      }
+
+      .slider-button_right:hover,
+      .slider-button_left:hover {
+        display: none;
+      }
+
 }
