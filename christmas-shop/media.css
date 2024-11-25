@@ -1,7 +1,6 @@
 @import 'node_modules/modern-normalize/modern-normalize.css';
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-
 @media (max-width: 1439px) {
 
   .container, .header, .footer {
@@ -72,6 +71,13 @@
 }
 
 @media (max-width: 768px) {
+  .content_button:hover, .slider-button_right:hover,
+  .gifts-item:hover, .header_item:hover, .product_team:hover,
+  .footer-contacts:hover, .telegram:hover, .facebook:hover,
+  .instagram:hover, .twitter:hover, .product_team:hover, .gift_card:hover {
+    display: none;
+  }
+
     .main {
         margin: 0 auto;
         padding: 0 auto;
@@ -334,6 +340,13 @@
 }
 
 @media (max-width: 380px) {
+
+  .content_button:hover, .slider-button_right:hover,
+  .gifts-item:hover, .header_item:hover, .product_team:hover,
+  .footer-contacts:hover, .telegram:hover, .facebook:hover,
+  .instagram:hover, .twitter:hover, .product_team:hover, .gift_card:hover {
+    display: none;
+  }
 
   .container, .header, .footer {
     width: 380px;
