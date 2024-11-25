@@ -157,14 +157,17 @@ header {
 .header_section {
   display: flex;
   justify-content: space-between;
-  padding: 9.5px 82.5px 12px 102px;
+  padding: 6px 104.5px 7.5px 102px;
 }
 
 .header_nav {
   display: flex;
   justify-content: flex-start;
   gap: 8px;
-  padding: 12px 0px 12px 0px;
+}
+
+.header_nav-list {
+  display: flex;
 }
 
 .header_item {
@@ -178,7 +181,7 @@ header {
   max-height: 40px;
   max-width: 141px;
   border-radius: 12px;
-  padding-top: 11px;
+  padding-top: 14px;
 }
 
 .logo-icon {

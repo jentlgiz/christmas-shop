@@ -1,6 +1,76 @@
 @import 'node_modules/modern-normalize/modern-normalize.css';
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+
+@media (max-width: 1439px) {
+
+  .container, .header, .footer {
+    width: 1437px;
+  }
+
+  .best-gifts_row {
+    display: grid;
+    grid-template-columns: 310px 310px 310px;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .slider_row {
+    display: grid;
+    grid-template-columns: 55px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 999px) {
+
+  .container, .header, .footer {
+    width: 780px;
+  }
+
+  .best-gifts_row {
+    display: grid;
+    grid-template-columns: 310px 310px;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .slider_row {
+    display: grid;
+    grid-template-columns: 5px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .container, .header, .footer {
+    width: 780px;
+  }
+
+  .best-gifts_row {
+    display: grid;
+    grid-template-columns: 310px 310px;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .slider_row {
+    display: grid;
+    grid-template-columns: 5px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
 @media (max-width: 768px) {
     .main {
         margin: 0 auto;
@@ -108,7 +178,6 @@
       }
 
       .slider_row {
-        max-width: 1993px;
         display: grid;
         grid-template-columns: 593px 184px 200px 330px 200px 224px 200px 315px 200px;
         gap: 20px;
@@ -178,6 +247,92 @@
       }
 }
 
+@media (max-width: 700px) {
+  .slider_row {
+    display: grid;
+    grid-template-columns: 658px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+    overflow: hidden;
+  }
+
+  .footer-contacts {
+    width: 480px;
+    height: 204px;
+    display: flex;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 514px) {
+  .slider_row {
+    display: grid;
+    grid-template-columns: 733px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+    overflow: hidden;
+  }
+
+  .best-gifts_row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-contacts {
+    width: 480px;
+    height: 204px;
+    display: flex;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .about_box {
+    max-height: 880px;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 0px 0px 0px;
+  }
+
+  .about_img {
+    height: 528px;
+    padding-top: 20px;
+  }
+
+  .slider_row {
+    display: grid;
+    grid-template-columns: 728px 184px 200px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+    overflow: hidden;
+  }
+
+  .best-gifts_row {
+    display: grid;
+    grid-template-columns: 310px;
+    justify-content: center;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-contacts {
+    width: 450px;
+    height: 204px;
+    display: flex;
+    gap: 12px;
+  }
+}
+
 @media (max-width: 380px) {
 
   .container {
@@ -201,7 +356,6 @@
   }
 
   .slider_row {
-    max-width: 1993px;
     display: grid;
     grid-template-columns: 787px 184px 200px 330px 200px 224px 200px 315px 200px;
     gap: 20px;
