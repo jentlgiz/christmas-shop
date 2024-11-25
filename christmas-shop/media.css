@@ -335,7 +335,7 @@
 
 @media (max-width: 380px) {
 
-  .container {
+  .container, .header, .footer {
     width: 380px;
   }
 
