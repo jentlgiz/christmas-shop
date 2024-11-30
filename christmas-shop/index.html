@@ -38,22 +38,25 @@
           </defs></svg
         >the gifts</a>
       </div>
-    <nav class="header_nav">
-    <ul class="header_nav-list">
-      <li><a href="../christmas-shop/home/gifts.html" class="header_item small_text">gifts</a></li>
-      <li><a href="#about-gifts" class="header_item small_text">about</a></li>
-      <li><a href="#best-gifts" class="header_item small_text">best</a></li>
-      <li><a href="#footer_contacts" class="header_item small_text">contacts</a></li>
-    </ul>
-    </nav>
-    <button class="header_button">
-      <img src="../christmas-shop/assets/Vector.svg" alt="">
-      <img src="../christmas-shop/assets/Vector.svg" alt="">
-    </button>
+    <div class="header_nav">
+      <a href="../christmas-shop/home/gifts.html" class="header_item small_text">gifts</a>
+      <a href="#about-gifts" class="header_item small_text">about</a>
+      <a href="#best-gifts" class="header_item small_text">best</a>
+      <a href="#footer" class="header_item small_text">contacts</a>
+      </div>
+    <div class="header_button">
+      <div class="button_burger"></div>
+    </div>
+    <div class="header_nav-media">
+      <a href="#gifts" class="header_media-item large_text">gifts</a>
+      <a href="#about-gifts" class="header_media-item large_text">about</a>
+      <a href="#best-gifts" class="header_media-item large_text">best</a>
+      <a href="#footer" class="header_media-item large_text">contacts</a>
+    </div>
      </div>
   </header>
   <main class="container main">
-    <div class="hero-container_img">
+    <div class="hero-container">
     <div class="wrapper hero_section">
     <section class="hero_box">
         <p class="caption">Merry Christmas</p>
@@ -63,7 +66,7 @@
     </section>
     </div>
   </div>
-    <div class="container about_section">
+    <div class="container about_section" id="about-gifts">
       <section class="about_box">
         <div class="about_description">
         <p class="caption about_caption">About</p>
@@ -102,7 +105,7 @@
         </div>
       </section>
     </div>
-    <section class="container best-gifts_section">
+    <section class="container best-gifts_section" id="best-gifts">
       <div class="best-gifts_label">
         <p class="caption best-gifts_caption">Best Gifts</p>
         <h3 class="slogan-header">especially for you</h3>
@@ -138,7 +141,7 @@
         </article>
       </div>
     </section>
-    <div class="CTA-container_img">
+    <div class="CTA-container">
     <div class="CTA_section">
     <section class="CTA_box">
         <h5 class="slogan-header">Ready to start your journey to a better version of yourself?</h5>
@@ -171,7 +174,7 @@
     </div>
   </div>
   </main>
-  <footer class="footer">
+  <footer class="footer" id="footer">
     <div class="wrapper-footer">
       <div class="footer-section">
         <a href="tel:+375(29)111-22-33" class="footer-contacts">
@@ -505,5 +508,6 @@
       </div>
     </div>
   </footer>
+  <script src="./home/main.js"></script>
 </body>
 </html>
