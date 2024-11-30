@@ -210,64 +210,9 @@ main {
   transition: 0.5s;
 }
 
-/* .header_button {
-  display: none;
-} */
-
 .header_button {
-  width: 40px;
-  height: 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  justify-content: center;
-  align-items: center;
-  border: 0;
-  background-color: rgb(221, 221, 26);
+  display: none;
 }
-
-.button_burger  {
-  position: relative;
-  width: 20px;
-  height: 5px;
-  background-color: rgba(24, 28, 41, 1);
-}
-
-.button_burger::before {
-  content: "";
-  top: -10px;
-  display: block;
-  position: absolute;
-  width: 20px;
-  height: 5px;
-  border: solid 1px;
-  background-color: #4361FF;
-}
-
-/* .button_burger::after {
-  content: "";
-  top: 10px;
-  display: block;
-  position: absolute;
-  width: 20px;
-  height: 5px;
-  border: solid 1px;
-  background-color: #2cc674;
-} */
-
-/* on click */
-
-.button_burger.click  {
-  transform: rotate(-45deg);
-  top: 0;
-}
-
-.button_burger.click::before {
-  transform: rotate(45deg);
-  top: 0;
-}
-
-
 
 /* hero section */
 

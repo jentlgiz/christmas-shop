@@ -1,7 +1,7 @@
 @import 'node_modules/modern-normalize/modern-normalize.css';
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-@media (min-width: 379px) and (max-width: 759px) {
+@media (min-width: 379px) and (max-width: 659px) {
 
   .container,
   .header,
@@ -14,14 +14,49 @@
     display: none;
   }
 
+  /* header burger button */
+
   .header_button {
+    width: 40px;
+    height: 40px;
     display: flex;
+    gap: 8px;
     flex-direction: column;
-    gap: 6px;
-    padding-top: 5px;
-    background-color: white;
-    border: white;
+    justify-content: center;
+    align-items: center;
+    border: 0;
+    cursor: pointer;
+    position: relative;
+    background-color: rgba(255, 255, 255, 1);
   }
+
+  .burger_top {
+    width: 22px;
+    height: 1px;
+    background-color: rgba(24, 28, 41, 1);
+    transition: transform 0.2s ease-in 0.2s;
+  }
+
+  .burger_bottom {
+    width: 22px;
+    height: 1px;
+    background-color: rgba(24, 28, 41, 1);
+    transition: transform 0.2s ease-in 0.2s;
+  }
+
+  .burger_top.click {
+    position: absolute;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease-in 0.2s;
+  }
+
+  .burger_bottom.click {
+    position: absolute;
+    transform: rotate(-45deg);
+    transition: transform 0.2s ease-in 0.2s;
+  }
+
+  /* end of header button burger  */
 
   .hero-container {
     max-width: 380px;
@@ -141,7 +176,8 @@
   }
 }
 
-@media (min-width: 760px) and (max-width: 1000px) {
+
+@media (min-width: 660px) and (max-width: 769px) {
 
   .container,
   .header,
