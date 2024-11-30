@@ -214,6 +214,10 @@ main {
   display: none;
 }
 
+.header_nav-media {
+  display: none;
+}
+
 /* hero section */
 
 .hero-container {
