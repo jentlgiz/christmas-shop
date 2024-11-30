@@ -57,7 +57,7 @@ main {
   background-color: #FF4646;
 }
 
-.hero-container_img, .hero_section,
+.hero-container, .hero_section,
 .about_img, .slider_pic, .container,
 .CTA_section,.gift-work_img,
 .gift-health_img,
@@ -216,7 +216,7 @@ main {
 
 /* hero section */
 
-.hero-container_img {
+.hero-container {
   max-width: 1440px;
   max-height: 524px;
   background-image: url(../christmas-shop/images/bg-snow.png);
@@ -267,40 +267,40 @@ main {
 /* about section */
 
 .about_section {
-  display: flex;
-  flex-direction: column;
-  padding: 60px 82px 60px 82px;
+  max-height: 648px;
   background-image: url(./images/bg-snow.png);
   background-position: center 0px;
   background-size: 108%;
+  padding: 60px 82px 60px 82px;
+}
+
+.about_box {
+  max-height: 528px;
+  display: grid;
+  grid-template-columns: 638px 638px;
+  grid-template-rows: 528px 528px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
 }
 
 .about_description {
+  max-width: 470px;
+  max-height: 328px;
   display: flex;
-  justify-content: center;
   flex-direction: column;
+  align-self: center;
   gap: 20px;
-  padding: 2px 160px 0px 60px;
+  padding: 60px 0px 58px 60px;
 }
 
 .about_slogan, .about_text {
   color: #181C29;
 }
 
-.about_box {
-  max-height: 528px;
-  background-color:#FFFFFF;
-  border-radius: 20px;
-  display: grid;
-  grid-template-rows: 528px 528px;
-  grid-template-columns: 1fr 1fr;
-}
-
 .about_img {
   background-image: url(./images/santa.png);
   background-position: center;
   border-radius: 20px;
-  max-height: 528px;
 }
 
 /* slider  */
