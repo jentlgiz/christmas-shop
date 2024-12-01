@@ -2,6 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 @media (min-width: 379px) and (max-width: 659px) {
+
+  body.click {
+    position: fixed;
+  }
+
   .header {
     margin-top: auto;
   }
@@ -84,22 +89,22 @@
     gap: 8px;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     background-color: rgb(255, 255, 255);
     height: 100%;
     width: 100%;
     position: fixed;
     left: 100%;
-    top: 18%;
+    top: 10%;
   }
 
   .header_nav-media.click {
     left: 0%;
-    top: 18%;
-    /* transition: transform 0.2s ease-in; */
+    top: 10%;
   }
 
-  .header_media-item  {
-    color:#181C29;
+  .header_media-item {
+    color: #181C29;
     padding: 12px 20px 12px 20px;
   }
 
@@ -266,12 +271,20 @@
   }
 }
 
+/* MEDIA 379 - 659 PX !!! */
+
+
+/* MEDIA 660 - 769 PX !!! */
+
 @media (min-width: 660px) and (max-width: 769px) {
 
- a, a:visited, li, ul {
-  text-decoration: none;
-  list-style-type: none;
-}
+  a,
+  a:visited,
+  li,
+  ul {
+    text-decoration: none;
+    list-style-type: none;
+  }
 
   .container,
   .header,
@@ -302,8 +315,8 @@
     top: 50px;
   }
 
-  .header_media-item  {
-    color:#181C29;
+  .header_media-item {
+    color: #181C29;
     padding: 12px 20px 12px 20px;
   }
 
