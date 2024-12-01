@@ -281,12 +281,7 @@
   }
 }
 
-/* MEDIA 379 - 659 PX !!! */
-
-
-/* MEDIA 660 - 769 PX !!! */
-
-@media (min-width: 659px) and (max-width: 999px) {
+@media (min-width: 659px) and (max-width: 1010px) {
   html {
     scroll-behavior: smooth;
   }
@@ -545,15 +540,15 @@
   }
 
   .gifts-container {
-    max-width: 380px;
+    max-width: 768px;
     background-image: url(./images/bg-garland.png);
     background-color: #FF4646;
     background-size: 100%;
   }
 
   .gifts-menu {
-    max-width: 380px;
-    height: 160px;
+    max-width: 768px;
+    height: 63px;
     display: flex;
     justify-content: center;
   }
@@ -561,117 +556,22 @@
   .gifts_box {
     display: flex;
     align-self: center;
-    width: 376px;
+    width: 386px;
   }
 
   .gifts-menu-nav {
-    width: 354px;
+    width: 767px;
     height: 40px;
+    display: flex;
+    justify-content: center;
   }
 
   .gifts-menu_list {
-    margin-top: 120px;
-    width: 370px;
-    gap: 0px;
+    margin-top: 22px;
+    width: 452px;
   }
 
   .gifts-item {
     padding: 20px 8px 20px 8px;
   }
-
-
-
-
-
-  /* a,
-  a:visited,
-  li,
-  ul {
-    text-decoration: none;
-    list-style-type: none;
-  }
-
-  .container,
-  .header,
-  .main,
-  .footer {
-    max-width: 768px;
-  }
-
-  .header_nav {
-    display: none;
-  }
-
-  .header_nav-media {
-    display: flex;
-    gap: 8px;
-    flex-direction: column;
-    align-items: center;
-    background-color: rgb(255, 255, 255);
-    height: 100%;
-    width: 100%;
-    position: fixed;
-    top: 0;
-    left: -100%;
-  }
-
-  .header_nav-media.click {
-    left: 0;
-    top: 50px;
-  }
-
-  .header_media-item {
-    color: #181C29;
-    padding: 12px 20px 12px 20px;
-  }
-
-  .about_section {
-    max-height: 648px;
-    padding: 60px 8px 60px 8px;
-  }
-
-  .about_box {
-    max-height: 528px;
-    display: grid;
-    grid-template-columns: 376px 376px;
-    grid-template-rows: 528px 528px;
-    border-radius: 20px;
-    background-color: #FFFFFF;
-  }
-
-  .about_img {
-    background-image: url(./images/santa.png);
-    background-position: center;
-    border-radius: 20px;
-  }
-
-  .best-gifts_row {
-    display: grid;
-    grid-template-columns: 310px 310px;
-    justify-content: center;
-    gap: 12px;
-    padding-top: 20px;
-  }
-
-  .footer-section {
-    display: grid;
-    grid-template-columns: 204px;
-    grid-template-columns: 752px;
-    gap: 12px;
-    justify-content: center;
-    padding: 4px 0px 58px 0px;
-  }
-
-
-  .footer-contacts {
-    background-color: rgba(236, 243, 248, 1);
-    color: #181C29;
-    border-radius: 20px;
-    padding: 20px;
-    width: 752px;
-    height: 204px;
-    gap: 12px;
-    align-items: center;
-    padding-bottom: 10px;
-  } */
 }
