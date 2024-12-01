@@ -95,7 +95,7 @@
   .header_nav-media.click {
     left: 0%;
     top: 18%;
-    transition: transform 0.2s ease-in;
+    /* transition: transform 0.2s ease-in; */
   }
 
   .header_media-item  {
@@ -199,7 +199,7 @@
   }
 
   .footer {
-    padding: 60px 8px 60px 8px;
+    padding: 57px 8px 60px 8px;
   }
 
   .footer-section {
@@ -221,8 +221,50 @@
     align-items: center;
     padding-bottom: 10px;
   }
-}
 
+  .footer_text {
+    margin-top: -7px;
+  }
+
+  .footer_title {
+    margin-top: -3px;
+  }
+
+  .gifts-container {
+    max-width: 380px;
+    background-image: url(./images/bg-garland.png);
+    background-color: #FF4646;
+    background-size: 100%;
+  }
+
+  .gifts-menu {
+    max-width: 380px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .gifts_box {
+    display: flex;
+    align-self: center;
+    width: 376px;
+  }
+
+  .gifts-menu-nav {
+    width: 354px;
+    height: 40px;
+  }
+
+  .gifts-menu_list {
+    margin-top: 120px;
+    width: 370px;
+    gap: 0px;
+  }
+
+  .gifts-item {
+    padding: 20px 8px 20px 8px;
+  }
+}
 
 @media (min-width: 660px) and (max-width: 769px) {
 
