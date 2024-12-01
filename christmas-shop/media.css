@@ -56,7 +56,7 @@
     background-color: rgba(24, 28, 41, 1);
     position: absolute;
     top: 0px;
-    transition: transform 0.2s ease-in, top 0.2s linear;
+    transition: transform 0.5s ease-in, top 0.4s linear;
   }
 
   .button_burger::after {
@@ -67,19 +67,19 @@
     background-color: rgba(24, 28, 41, 1);
     position: absolute;
     top: -8px;
-    transition: transform 0.2s ease-in, top 0.2s linear;
+    transition: transform 0.5s ease-in, top 0.4s linear;
   }
 
   .button_burger.click::before {
     transform: rotate(45deg);
     top: 0;
-    transition: top 0.2s linear, transform 0.2s ease-in;
+    transition: top 0.4s linear, transform 0.5s ease-in;
   }
 
   .button_burger.click::after {
     transform: rotate(-45deg);
     top: 0;
-    transition: top 0.2s linear, transform 0.2s ease-in;
+    transition: top 0.4s linear, transform 0.5s ease-in;
   }
 
   /* header media menu */
@@ -94,13 +94,17 @@
     height: 100%;
     width: 100%;
     position: fixed;
-    left: 100%;
-    top: 10%;
+    right: 0;
+    top: 45px;
+    transform: translateX(100%);
+    transition: all 0.7s ease-in;
   }
 
   .header_nav-media.click {
     left: 0%;
-    top: 10%;
+    top: 45px;
+    transform: translateX(0);
+    transition: all 0.7s ease-in;
   }
 
   .header_media-item {
