@@ -21,6 +21,23 @@ body {
   padding: 0;
 }
 
+.media_overlay {
+  display: none;
+  position: absolute;
+  z-index: 9;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(48, 87, 216, 0.75);
+  pointer-events: none;
+}
+
+.media_overlay.click {
+  display: none;
+  /* pointer-events: all; */
+}
+
 h1,
 h2,
 h3,
@@ -52,12 +69,16 @@ main {
   margin: 0 auto;
 }
 
-.container {
+.container,
+.gifts-menu {
   background-color: #FF4646;
 }
 
-.hero-container_img, .hero_section,
-.about_img, .slider_pic, .container {
+.hero-container, .hero_section,
+.about_img, .slider_pic, .container,
+.CTA_section,.gift-work_img,
+.gift-health_img,
+.gift-harmony_img, .gifts-container {
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -148,26 +169,34 @@ main {
   color: #FFFFFF;
 }
 
-/* header */
+/* hover effects */
 
-header {
-  margin: 0 auto;
+.telegram:hover,
+.facebook:hover,
+.instagram:hover,
+.twitter:hover,
+.product_team:hover,
+.footer-contacts:hover,
+.gift_card:hover,
+.header_item:hover,
+.about_caption {
+  color: #FF4646;
+  transition: 0.5s;
 }
+
+/* header */
 
 .header_section {
   display: flex;
   justify-content: space-between;
-  padding: 6px 104.5px 7.5px 102px;
+  padding: 12px 83px 12px 101px;
 }
 
 .header_nav {
   display: flex;
   justify-content: flex-start;
   gap: 8px;
-}
-
-.header_nav-list {
-  display: flex;
+  padding: 0px;
 }
 
 .header_item {
@@ -181,7 +210,7 @@ header {
   max-height: 40px;
   max-width: 141px;
   border-radius: 12px;
-  padding-top: 14px;
+  padding-top: 7px;
 }
 
 .logo-icon {
@@ -195,7 +224,6 @@ header {
 
 .header_item:hover {
   background-color: rgba(255, 70, 70, 0.1);
-  color: #FF4646;
   transition: 0.5s;
 }
 
@@ -203,9 +231,13 @@ header {
   display: none;
 }
 
+.header_nav-media {
+  display: none;
+}
+
 /* hero section */
 
-.hero-container_img {
+.hero-container {
   max-width: 1440px;
   max-height: 524px;
   background-image: url(../christmas-shop/images/bg-snow.png);
@@ -256,44 +288,40 @@ header {
 /* about section */
 
 .about_section {
-  display: flex;
-  flex-direction: column;
-  padding: 60px 82px 60px 82px;
+  max-height: 648px;
   background-image: url(./images/bg-snow.png);
   background-position: center 0px;
   background-size: 108%;
+  padding: 60px 82px 60px 82px;
+}
+
+.about_box {
+  max-height: 528px;
+  display: grid;
+  grid-template-columns: 638px 638px;
+  grid-template-rows: 528px 528px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
 }
 
 .about_description {
+  max-width: 470px;
+  max-height: 328px;
   display: flex;
-  justify-content: center;
   flex-direction: column;
+  align-self: center;
   gap: 20px;
-  padding: 2px 160px 0px 60px;
-}
-
-.about_caption {
-  color: #FF4646;
+  padding: 60px 0px 58px 60px;
 }
 
 .about_slogan, .about_text {
   color: #181C29;
 }
 
-.about_box {
-  max-height: 528px;
-  background-color:#FFFFFF;
-  border-radius: 20px;
-  display: grid;
-  grid-template-rows: 528px 528px;
-  grid-template-columns: 1fr 1fr;
-}
-
 .about_img {
   background-image: url(./images/santa.png);
   background-position: center;
   border-radius: 20px;
-  max-height: 528px;
 }
 
 /* slider  */
@@ -320,14 +348,22 @@ header {
 .slider_row {
   max-width: 1993px;
   display: grid;
-  grid-template-columns: 55px 184px 200px 330px 200px 224px 200px 315px 200px;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: 2fr;
+  grid-column-gap: 20px;
+  grid-row-gap: 1px;
   gap: 20px;
-  padding-top: 20px;
+  padding: 20px 0px 0px 75px;
+}
+
+.slider_text {
+  height: 98px;
+  width: auto;
 }
 
 .slider_pic {
   height: 200px;
-  width: auto;
+  width: 200px;
   border-radius: 20px;
 }
 
@@ -429,11 +465,6 @@ header {
   cursor: pointer;
 }
 
-.gift_card:hover {
-  color: #FF4646;
-  transition: 0.5s;
-}
-
 .gift_description {
   background-color: #FFFFFF;
   height: 112px;
@@ -449,7 +480,6 @@ header {
 .gift-harmony_img {
   height: 230px;
   width: 310px;
-  background-size: cover;
 }
 
 .gift-work_img {
@@ -478,7 +508,7 @@ header {
 
 /* cta section */
 
-.CTA-container_img {
+.CTA-container {
   background-image: url(./images/bg-snow.png);
   background-size: 111%;
   background-position: center 0px;
@@ -486,14 +516,12 @@ header {
 
 .CTA_section {
   background-image: url(./images/bg-forest.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center -1px;
+  background-position: center 0px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 116px 0px 120px 0px;
+  padding: 122px 0px 118px 0px;
 }
 
 .CTA_box {
@@ -506,13 +534,13 @@ header {
   padding: 60px 0px 0px 0px;
 }
 
-.CTA_box .content_button {
+.CTA_box .content_button,
+.CTA-timer_wrapper {
   align-self: center;
 }
 
 .CTA-timer_wrapper {
   display: flex;
-  align-self: center;
   border-radius: 20px;
   padding-top: 5px;
   padding-bottom: 60px;
@@ -554,7 +582,7 @@ header {
   display: flex;
   gap: 12px;
   justify-content: center;
-  padding: 5px 0px 60px 0px;
+  padding: 4px 0px 58px 0px;
 }
 
 .footer-contacts {
@@ -569,11 +597,6 @@ header {
   flex-direction: column;
   align-items: center;
   padding-bottom: 10px;
-}
-
-.footer-contacts:hover {
-  color: #FF4646;
-  transition: 0.5s;
 }
 
 .footer_text {
@@ -594,7 +617,7 @@ header {
 
 .socials {
   display: flex;
-  gap: 30px;
+  gap: 28px;
   padding: 10px 0px 10px 0px;
   color: #181C29;
 }
@@ -602,23 +625,11 @@ header {
 .telegram,
 .facebook,
 .instagram,
-.twitter {
+.twitter,
+.product_team {
   display: flex;
   justify-content: center;
   color: #181C29;
-}
-
-.telegram:hover,
-.facebook:hover,
-.instagram:hover,
-.twitter:hover,
-.product_team:hover {
-  color: #FF4646;
-  transition: 0.5s;
-}
-
-.product_team {
-  color:#181C29;
 }
 
 /* gifts page */
@@ -637,7 +648,6 @@ header {
   background-image: url(./images/bg-garland.png);
   background-color: #FF4646;
   border-radius: 20px 20px 0px 0px;
-  background-repeat: no-repeat;
   height: 200px;
   display: flex;
   flex-direction: column;
@@ -652,10 +662,6 @@ header {
   height: 144px;
   padding-top: 30px;
   padding-left: 1px;
-}
-
-.gifts-menu {
-  background-color: #FF4646;
 }
 
 .gifts-cards {
@@ -693,7 +699,7 @@ header {
   color: #FFFFFF;
 }
 
-.item_all {
+.gifts_item-click {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.3);
   cursor: default;
