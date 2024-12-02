@@ -2,6 +2,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 @media (min-width: 379px) and (max-width: 659px) {
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body.click {
+    position: fixed;
+  }
+
   .header {
     margin-top: auto;
   }
@@ -51,7 +60,7 @@
     background-color: rgba(24, 28, 41, 1);
     position: absolute;
     top: 0px;
-    transition: transform 0.2s ease-in, top 0.2s linear;
+    transition: transform 0.6s ease-in, top 0.5s linear;
   }
 
   .button_burger::after {
@@ -62,19 +71,19 @@
     background-color: rgba(24, 28, 41, 1);
     position: absolute;
     top: -8px;
-    transition: transform 0.2s ease-in, top 0.2s linear;
+    transition: transform 0.6s ease-in, top 0.5s linear;
   }
 
   .button_burger.click::before {
     transform: rotate(45deg);
     top: 0;
-    transition: top 0.2s linear, transform 0.2s ease-in;
+    transition: top 0.5s linear, transform 0.6s ease-in;
   }
 
   .button_burger.click::after {
     transform: rotate(-45deg);
     top: 0;
-    transition: top 0.2s linear, transform 0.2s ease-in;
+    transition: top 0.5s linear, transform 0.6s ease-in;
   }
 
   /* header media menu */
@@ -84,22 +93,27 @@
     gap: 8px;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     background-color: rgb(255, 255, 255);
-    height: 100%;
-    width: 100%;
+    height: 748px;
+    width: 380px;
+    padding-top: 40px;
     position: fixed;
-    left: 100%;
-    top: 18%;
+    right: 0;
+    top: 45px;
+    transform: translateX(100%);
+    transition: all 0.7s ease-in;
   }
 
   .header_nav-media.click {
     left: 0%;
-    top: 18%;
-    transition: transform 0.2s ease-in;
+    top: 45px;
+    transform: translateX(0);
+    transition: all 0.7s ease-in;
   }
 
-  .header_media-item  {
-    color:#181C29;
+  .header_media-item {
+    color: #181C29;
     padding: 12px 20px 12px 20px;
   }
 
@@ -170,10 +184,11 @@
 
   .slider_row {
     max-width: 1993px;
-    display: inline-grid;
-    grid-template-rows: 200px;
-    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    grid-template-columns: 184px 200px 200px 330px 200px 224px 200px 315px 200px;
     gap: 20px;
+    padding-top: 20px;
+    padding-left: 9px;
   }
 
   .slider_pic {
@@ -199,7 +214,7 @@
   }
 
   .footer {
-    padding: 60px 8px 60px 8px;
+    padding: 57px 8px 60px 8px;
   }
 
   .footer-section {
@@ -221,15 +236,63 @@
     align-items: center;
     padding-bottom: 10px;
   }
+
+  .footer_text {
+    margin-top: -7px;
+  }
+
+  .footer_title {
+    margin-top: -3px;
+  }
+
+  .gifts-container {
+    max-width: 380px;
+    background-image: url(./images/bg-garland.png);
+    background-color: #FF4646;
+    background-size: 100%;
+  }
+
+  .gifts-menu {
+    max-width: 380px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .gifts_box {
+    display: flex;
+    align-self: center;
+    width: 376px;
+  }
+
+  .gifts-menu-nav {
+    width: 354px;
+    height: 40px;
+  }
+
+  .gifts-menu_list {
+    margin-top: 120px;
+    width: 370px;
+    gap: 0px;
+  }
+
+  .gifts-item {
+    padding: 20px 8px 20px 8px;
+  }
 }
 
+@media (min-width: 659px) and (max-width: 1010px) {
+  html {
+    scroll-behavior: smooth;
+  }
 
-@media (min-width: 660px) and (max-width: 769px) {
+  body.click {
+    position: fixed;
+  }
 
- a, a:visited, li, ul {
-  text-decoration: none;
-  list-style-type: none;
-}
+  .header {
+    margin-top: auto;
+  }
 
   .container,
   .header,
@@ -242,49 +305,193 @@
     display: none;
   }
 
+  .header_section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 12px 7px 12px 29px;
+  }
+
+  /* header button */
+
+  .header_button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 8px;
+  }
+
+  .button_burger {
+    width: 20px;
+    height: 1px;
+    background-color: #FFFFFF;
+    position: relative;
+  }
+
+  .button_burger::before {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 1px;
+    background-color: rgba(24, 28, 41, 1);
+    position: absolute;
+    top: 0px;
+    transition: transform 0.6s ease-in, top 0.5s linear;
+  }
+
+  .button_burger::after {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 1px;
+    background-color: rgba(24, 28, 41, 1);
+    position: absolute;
+    top: -8px;
+    transition: transform 0.6s ease-in, top 0.5s linear;
+  }
+
+  .button_burger.click::before {
+    transform: rotate(45deg);
+    top: 0;
+    transition: top 0.5s linear, transform 0.6s ease-in;
+  }
+
+  .button_burger.click::after {
+    transform: rotate(-45deg);
+    top: 0;
+    transition: top 0.5s linear, transform 0.6s ease-in;
+  }
+
+  /* header media menu */
+
   .header_nav-media {
     display: flex;
     gap: 8px;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     background-color: rgb(255, 255, 255);
-    height: 100%;
-    width: 100%;
+    height: 960px;
+    width: 768px;
+    padding-top: 40px;
     position: fixed;
-    top: 0;
-    left: -100%;
+    right: 0;
+    top: 45px;
+    transform: translateX(100%);
+    transition: all 0.7s ease-in;
   }
 
   .header_nav-media.click {
-    left: 0;
-    top: 50px;
+    left: 0%;
+    top: 45px;
+    transform: translateX(0);
+    transition: all 0.7s ease-in;
   }
 
-  .header_media-item  {
-    color:#181C29;
+  .header_media-item {
+    color: #181C29;
     padding: 12px 20px 12px 20px;
   }
 
-  /* about section */
+  /* hero container */
+
+  .hero-container {
+    max-width: 768px;
+    background-image: url(../christmas-shop/images/bg-snow.png);
+    background-size: 163%;
+    background-position: -242px 1px;
+  }
+
+  .wrapper.hero_section {
+    padding-bottom: 70px;
+  }
+
+  .hero_section {
+    display: flex;
+    justify-content: center;
+    background-image: url(../christmas-shop/images/bg-ball.png);
+    background-position: center 0px;
+    background-size: 163%;
+  }
+
+  .hero-slogan {
+    text-align: center;
+    width: 430px;
+  }
+
+  .hero_box {
+    display: flex;
+    gap: 12px;
+    padding: 60px 0px 12px 0px;
+  }
 
   .about_section {
-    max-height: 648px;
-    padding: 60px 8px 60px 8px;
+    max-height: 1000px;
+    padding: 98px 8px 60px 8px;
+    background-position: center 40px;
+    background-size: 202%;
   }
 
   .about_box {
     max-height: 528px;
+    max-width: 752px;
     display: grid;
     grid-template-columns: 376px 376px;
-    grid-template-rows: 528px 528px;
     border-radius: 20px;
     background-color: #FFFFFF;
+  }
+
+  .about_description {
+    padding: 1px 45px 0px 60px;
   }
 
   .about_img {
     background-image: url(./images/santa.png);
     background-position: center;
     border-radius: 20px;
+    background-size: 175%;
+  }
+
+  .slider_section {
+    background-position: center 0px;
+  }
+
+  .slider_box {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 60px 0px 60px 0px;
+  }
+
+  .slider_row {
+    max-width: 1993px;
+    display: grid;
+    grid-template-columns: 184px 200px 317px 330px 200px 224px 200px 315px 200px;
+    gap: 20px;
+    padding-top: 20px;
+    padding-left: 9px;
+  }
+
+  .slider_pic {
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+  }
+
+  .slider_button {
+    display: flex;
+    align-self: flex-end;
+    gap: 20px;
+    padding-top: 20px;
+    padding-right: 8px;
+  }
+
+  .best-gifts_section {
+    background-size: 283%;
+    background-position: center 1px;
   }
 
   .best-gifts_row {
@@ -295,25 +502,76 @@
     padding-top: 20px;
   }
 
+  .CTA-container {
+    background-size: 209%;
+    background-position: center 0px;
+  }
+
+  .footer {
+    padding: 57px 8px 60px 8px;
+  }
+
   .footer-section {
-    display: grid;
-    grid-template-columns: 204px;
-    grid-template-columns: 752px;
+    display: flex;
+    flex-direction: column;
     gap: 12px;
     justify-content: center;
     padding: 4px 0px 58px 0px;
   }
-
 
   .footer-contacts {
     background-color: rgba(236, 243, 248, 1);
     color: #181C29;
     border-radius: 20px;
     padding: 20px;
-    width: 752px;
+    width: 748px;
     height: 204px;
     gap: 12px;
     align-items: center;
     padding-bottom: 10px;
+  }
+
+  .footer_text {
+    margin-top: -7px;
+  }
+
+  .footer_title {
+    margin-top: -3px;
+  }
+
+  .gifts-container {
+    max-width: 768px;
+    background-image: url(./images/bg-garland.png);
+    background-color: #FF4646;
+    background-size: 100%;
+  }
+
+  .gifts-menu {
+    max-width: 768px;
+    height: 63px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .gifts_box {
+    display: flex;
+    align-self: center;
+    width: 386px;
+  }
+
+  .gifts-menu-nav {
+    width: 767px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .gifts-menu_list {
+    margin-top: 22px;
+    width: 452px;
+  }
+
+  .gifts-item {
+    padding: 20px 8px 20px 8px;
   }
 }

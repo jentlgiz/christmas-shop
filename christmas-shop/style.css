@@ -21,6 +21,23 @@ body {
   padding: 0;
 }
 
+.media_overlay {
+  display: none;
+  position: absolute;
+  z-index: 9;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(48, 87, 216, 0.75);
+  pointer-events: none;
+}
+
+.media_overlay.click {
+  display: none;
+  /* pointer-events: all; */
+}
+
 h1,
 h2,
 h3,
@@ -331,14 +348,22 @@ main {
 .slider_row {
   max-width: 1993px;
   display: grid;
-  grid-template-columns: 55px 184px 200px 330px 200px 224px 200px 315px 200px;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: 2fr;
+  grid-column-gap: 20px;
+  grid-row-gap: 1px;
   gap: 20px;
-  padding-top: 20px;
+  padding: 20px 0px 0px 75px;
+}
+
+.slider_text {
+  height: 98px;
+  width: auto;
 }
 
 .slider_pic {
   height: 200px;
-  width: auto;
+  width: 200px;
   border-radius: 20px;
 }
 
